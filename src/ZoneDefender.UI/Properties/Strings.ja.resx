@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms</value></resheader>
+
+  <!-- Window titles -->
+  <data name="TitleRulesManager" xml:space="preserve"><value>ZoneDefender — ルール管理</value></data>
+  <data name="TitleSettings" xml:space="preserve"><value>ZoneDefender — 設定</value></data>
+  <data name="TitleAddRule" xml:space="preserve"><value>ルールを追加</value></data>
+  <data name="TitleNewConnection" xml:space="preserve"><value>ZoneDefender — 新しい接続</value></data>
+  <data name="TitleFileNotFound" xml:space="preserve"><value>ファイルが見つかりません</value></data>
+
+  <!-- Custom title bar tooltips -->
+  <data name="TitleBarMinimize" xml:space="preserve"><value>最小化</value></data>
+  <data name="TitleBarMaximize" xml:space="preserve"><value>最大化</value></data>
+  <data name="TitleBarRestore" xml:space="preserve"><value>元に戻す</value></data>
+  <data name="TitleBarClose" xml:space="preserve"><value>閉じる</value></data>
+
+  <!-- Toolbar buttons -->
+  <data name="ButtonAddRule" xml:space="preserve"><value>ルールを追加</value></data>
+  <data name="ButtonExport" xml:space="preserve"><value>エクスポート</value></data>
+  <data name="ButtonImport" xml:space="preserve"><value>インポート</value></data>
+  <data name="ButtonBack" xml:space="preserve"><value>戻る</value></data>
+  <data name="ToolTipSettings" xml:space="preserve"><value>設定</value></data>
+
+  <!-- DataGrid columns -->
+  <data name="ColumnProcess" xml:space="preserve"><value>プロセス</value></data>
+  <data name="ColumnFullPath" xml:space="preserve"><value>フルパス</value></data>
+  <data name="ColumnAction" xml:space="preserve"><value>アクション</value></data>
+
+  <!-- Common action buttons -->
+  <data name="ButtonAllow" xml:space="preserve"><value>許可</value></data>
+  <data name="ButtonBlock" xml:space="preserve"><value>ブロック</value></data>
+  <data name="ButtonDelete" xml:space="preserve"><value>削除</value></data>
+  <data name="ButtonCancel" xml:space="preserve"><value>キャンセル</value></data>
+  <data name="ButtonAdd" xml:space="preserve"><value>追加</value></data>
+  <data name="PlaceholderSelect" xml:space="preserve"><value>選択...</value></data>
+
+  <!-- Context menu -->
+  <data name="MenuCopyPath" xml:space="preserve"><value>パスをコピー</value></data>
+  <data name="MenuOpenContainingFolder" xml:space="preserve"><value>含むフォルダーを開く</value></data>
+  <data name="MenuWhatIsProcess" xml:space="preserve"><value>このプロセスとは？</value></data>
+
+  <!-- Tray icon -->
+  <data name="TrayTooltip" xml:space="preserve"><value>ZoneDefender</value></data>
+  <data name="MenuOpenRulesManager" xml:space="preserve"><value>ルール管理を開く</value></data>
+  <data name="MenuExit" xml:space="preserve"><value>終了</value></data>
+
+  <!-- Connection popup -->
+  <data name="LinkWhatIsThis" xml:space="preserve"><value>これは何ですか？</value></data>
+  <data name="CheckboxRemember" xml:space="preserve"><value>この設定を記憶する</value></data>
+  <!-- {0}=address, {1}=port, {2}=protocol -->
+  <data name="PopupConnectionText" xml:space="preserve"><value>{0}:{1} ({2}) への接続を試みています</value></data>
+
+  <!-- Add Rule dialog -->
+  <data name="LabelAction" xml:space="preserve"><value>アクション：</value></data>
+
+  <!-- Settings sections -->
+  <data name="SettingsSectionAppearance" xml:space="preserve"><value>外観</value></data>
+  <data name="SettingsSectionLogging" xml:space="preserve"><value>ログ</value></data>
+  <data name="SettingsSectionBlocking" xml:space="preserve"><value>ブロック</value></data>
+  <data name="SettingsSectionVpn" xml:space="preserve"><value>VPN 互換性</value></data>
+
+  <!-- Settings labels and help text -->
+  <data name="SettingsThemeLight" xml:space="preserve"><value>ライト</value></data>
+  <data name="SettingsThemeDark" xml:space="preserve"><value>ダーク</value></data>
+  <data name="SettingsLabelLogLevel" xml:space="preserve"><value>ログレベル</value></data>
+  <data name="SettingsHelpLogLevel" xml:space="preserve"><value>サービスと UI のログに即時反映されます。</value></data>
+  <data name="SettingsLabelBlockMode" xml:space="preserve"><value>ブロックモード</value></data>
+  <data name="SettingsHelpBlockMode" xml:space="preserve"><value>拒否は TCP RST を即時送信します。破棄はパケットを無音で廃棄します（20 秒タイムアウト）。</value></data>
+  <data name="SettingsBlockingIntro" xml:space="preserve"><value>各設定はブロックされたプロセスにのみ適用されます。</value></data>
+  <data name="SettingsLabelBlockIcmp" xml:space="preserve"><value>送信 ICMP をブロック</value></data>
+  <data name="SettingsHelpBlockIcmp" xml:space="preserve"><value>ping、tracert などの ICMP ツールをブロックします。TCP および UDP のトラフィックには影響しません。</value></data>
+  <data name="SettingsLabelBlockLoopback" xml:space="preserve"><value>ループバックトラフィックをブロック</value></data>
+  <data name="SettingsHelpBlockLoopback" xml:space="preserve"><value>ループバックトラフィック（127.x.x.x / ::1）をキャプチャし、プロセスルールを適用します。ローカルプロキシ経由の回避を防ぎます。localhost経由で通信するアプリに影響する場合があります。</value></data>
+  <data name="SettingsDescVpn" xml:space="preserve"><value>VPN プロトコルを除外して、ZoneDefender がトンネル通信に干渉しないようにします。</value></data>
+  <data name="SettingsHelpVpnRestart" xml:space="preserve"><value>VPN プリセットを変更するとパケットキャプチャが再起動します — 接続は 1 秒未満ブロックされます。</value></data>
+
+  <!-- VPN presets — protocol names and port numbers stay in English -->
+  <data name="VpnPresetNone" xml:space="preserve"><value>なし</value></data>
+  <data name="VpnPresetIKEv2" xml:space="preserve"><value>IKEv2 / IPSec  —  UDP 500, 4500</value></data>
+  <data name="VpnProvidersIKEv2" xml:space="preserve"><value>ProtonVPN、ExpressVPN、NordVPN、Windows 組み込み VPN</value></data>
+  <data name="VpnPresetWireGuard" xml:space="preserve"><value>WireGuard  —  UDP 51820</value></data>
+  <data name="VpnProvidersWireGuard" xml:space="preserve"><value>ProtonVPN、Mullvad、Mozilla VPN (Firefox VPN)</value></data>
+  <data name="VpnPresetOpenVPN" xml:space="preserve"><value>OpenVPN  —  UDP 1194</value></data>
+  <data name="VpnProvidersOpenVPN" xml:space="preserve"><value>ExpressVPN、NordVPN、Private Internet Access など</value></data>
+  <data name="VpnPresetCustom" xml:space="preserve"><value>カスタムポート：</value></data>
+  <data name="VpnCustomPortsTooltip" xml:space="preserve"><value>UDP ポート番号をカンマ区切りで入力（例：443,8080）</value></data>
+
+  <!-- Rule categories -->
+  <data name="CategoryUnanswered" xml:space="preserve"><value>未回答</value></data>
+  <data name="CategorySystem" xml:space="preserve"><value>システム</value></data>
+  <data name="CategoryApplications" xml:space="preserve"><value>アプリケーション</value></data>
+
+  <!-- Status -->
+  <data name="StatusConnecting" xml:space="preserve"><value>接続中...</value></data>
+
+  <!-- File-not-found dialogs -->
+  <data name="MsgFileNotFoundBody" xml:space="preserve"><value>プロセスファイルが見つかりませんでした。</value></data>
+  <!-- {0}=process path -->
+  <data name="MsgFileNotFoundDeleteBody" xml:space="preserve"><value>「{0}」が見つかりませんでした。
+
+このエントリを削除しますか？</value></data>
+
+  <!-- File dialog filters and defaults -->
+  <data name="DialogSelectProcess" xml:space="preserve"><value>ルールを追加するプロセスを選択</value></data>
+  <data name="FilterExecutables" xml:space="preserve"><value>実行可能ファイル (*.exe)|*.exe</value></data>
+  <data name="FilterJson" xml:space="preserve"><value>JSON ファイル (*.json)|*.json</value></data>
+  <data name="DefaultExportFilename" xml:space="preserve"><value>zonedefender-rules.json</value></data>
+
+  <!-- VPN detected dialog -->
+  <data name="TitleVpnDetected" xml:space="preserve"><value>ZoneDefender — VPN を検出しました</value></data>
+  <!-- {0}=VPN display name, {1}=protocol note e.g. "WireGuard — UDP 51820" -->
+  <data name="VpnDetectedBody" xml:space="preserve"><value>このシステムで {0} が検出されました。
+
+VPN との干渉を防ぐため、ZoneDefender が {0} のトンネルトラフィック ({1}) を許可するようにしますか？</value></data>
+  <data name="VpnDetectedSettingsNote" xml:space="preserve"><value>この設定はいつでも設定画面で変更できます。</value></data>
+  <data name="ButtonNoThanks" xml:space="preserve"><value>いいえ、結構です</value></data>
+  <data name="ButtonAllowTraffic" xml:space="preserve"><value>トラフィックを許可</value></data>
+
+  <!-- Search query construction (prefix + process name + suffix) -->
+  <data name="SearchQueryPrefix" xml:space="preserve"><value></value></data>
+  <data name="SearchQuerySuffix" xml:space="preserve"><value> とは</value></data>
+</root>

@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/ZoneDefender.Core/ZoneDefender.Core.csproj" />
+    <Project Path="src/ZoneDefender.Service/ZoneDefender.Service.csproj" />
+    <Project Path="src/ZoneDefender.UI/ZoneDefender.UI.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/ZoneDefender.Core.Tests/ZoneDefender.Core.Tests.csproj" />
+    <Project Path="tests/ZoneDefender.Service.Tests/ZoneDefender.Service.Tests.csproj" />
+    <Project Path="tests/ZoneDefender.UI.Tests/ZoneDefender.UI.Tests.csproj" />
+  </Folder>
+</Solution>

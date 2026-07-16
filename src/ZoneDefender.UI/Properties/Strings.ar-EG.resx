@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms</value></resheader>
+
+  <!-- Window titles -->
+  <data name="TitleRulesManager" xml:space="preserve"><value>ZoneDefender — مدير القواعد</value></data>
+  <data name="TitleSettings" xml:space="preserve"><value>ZoneDefender — الإعدادات</value></data>
+  <data name="TitleAddRule" xml:space="preserve"><value>إضافة قاعدة</value></data>
+  <data name="TitleNewConnection" xml:space="preserve"><value>ZoneDefender — اتصال جديد</value></data>
+  <data name="TitleFileNotFound" xml:space="preserve"><value>الملف مش موجود</value></data>
+
+  <!-- Custom title bar tooltips -->
+  <data name="TitleBarMinimize" xml:space="preserve"><value>تصغير</value></data>
+  <data name="TitleBarMaximize" xml:space="preserve"><value>تكبير</value></data>
+  <data name="TitleBarRestore" xml:space="preserve"><value>استعادة</value></data>
+  <data name="TitleBarClose" xml:space="preserve"><value>قفل</value></data>
+
+  <!-- Toolbar buttons -->
+  <data name="ButtonAddRule" xml:space="preserve"><value>إضافة قاعدة</value></data>
+  <data name="ButtonExport" xml:space="preserve"><value>تصدير</value></data>
+  <data name="ButtonImport" xml:space="preserve"><value>استيراد</value></data>
+  <data name="ButtonBack" xml:space="preserve"><value>رجوع</value></data>
+  <data name="ToolTipSettings" xml:space="preserve"><value>الإعدادات</value></data>
+
+  <!-- DataGrid columns -->
+  <data name="ColumnProcess" xml:space="preserve"><value>البرنامج</value></data>
+  <data name="ColumnFullPath" xml:space="preserve"><value>المسار الكامل</value></data>
+  <data name="ColumnAction" xml:space="preserve"><value>الحكم</value></data>
+
+  <!-- Common action buttons -->
+  <data name="ButtonAllow" xml:space="preserve"><value>سماح</value></data>
+  <data name="ButtonBlock" xml:space="preserve"><value>حجب</value></data>
+  <data name="ButtonDelete" xml:space="preserve"><value>حذف</value></data>
+  <data name="ButtonCancel" xml:space="preserve"><value>إلغاء</value></data>
+  <data name="ButtonAdd" xml:space="preserve"><value>إضافة</value></data>
+  <data name="PlaceholderSelect" xml:space="preserve"><value>اختار...</value></data>
+
+  <!-- Context menu -->
+  <data name="MenuCopyPath" xml:space="preserve"><value>انسخ المسار</value></data>
+  <data name="MenuOpenContainingFolder" xml:space="preserve"><value>افتح المجلد</value></data>
+  <data name="MenuWhatIsProcess" xml:space="preserve"><value>إيه البرنامج ده؟</value></data>
+
+  <!-- Tray icon -->
+  <data name="TrayTooltip" xml:space="preserve"><value>ZoneDefender</value></data>
+  <data name="MenuOpenRulesManager" xml:space="preserve"><value>افتح مدير القواعد</value></data>
+  <data name="MenuExit" xml:space="preserve"><value>خروج</value></data>
+
+  <!-- Connection popup -->
+  <data name="LinkWhatIsThis" xml:space="preserve"><value>إيه ده؟</value></data>
+  <data name="CheckboxRemember" xml:space="preserve"><value>اتذكر الإعداد ده</value></data>
+  <!-- {0}=address, {1}=port, {2}=protocol -->
+  <data name="PopupConnectionText" xml:space="preserve"><value>بيحاول يتصل بـ {0}:{1} ({2})</value></data>
+
+  <!-- Add Rule dialog -->
+  <data name="LabelAction" xml:space="preserve"><value>الحكم:</value></data>
+
+  <!-- Settings sections -->
+  <data name="SettingsSectionAppearance" xml:space="preserve"><value>الشكل</value></data>
+  <data name="SettingsSectionLogging" xml:space="preserve"><value>السجلات</value></data>
+  <data name="SettingsSectionBlocking" xml:space="preserve"><value>الحجب</value></data>
+  <data name="SettingsSectionVpn" xml:space="preserve"><value>توافق VPN</value></data>
+
+  <!-- Settings labels and help text -->
+  <data name="SettingsThemeLight" xml:space="preserve"><value>فاتح</value></data>
+  <data name="SettingsThemeDark" xml:space="preserve"><value>داكن</value></data>
+  <data name="SettingsLabelLogLevel" xml:space="preserve"><value>مستوى السجل</value></data>
+  <data name="SettingsHelpLogLevel" xml:space="preserve"><value>بيتطبق فوراً على سجلات الخدمة والواجهة.</value></data>
+  <data name="SettingsLabelBlockMode" xml:space="preserve"><value>نوع الحجب</value></data>
+  <data name="SettingsHelpBlockMode" xml:space="preserve"><value>الرفض بيبعت TCP RST فوراً. الإسقاط بيتجاهل الحزم بصمت (20 ثانية مهلة).</value></data>
+  <data name="SettingsBlockingIntro" xml:space="preserve"><value>ينطبق كل إعداد فقط على العمليات المحظورة.</value></data>
+  <data name="SettingsLabelBlockIcmp" xml:space="preserve"><value>حجب ICMP الصادر</value></data>
+  <data name="SettingsHelpBlockIcmp" xml:space="preserve"><value>بيحجب أوامر ping وtracert وأدوات ICMP التانية. مش بيأثر على ترافيك TCP أو UDP.</value></data>
+  <data name="SettingsLabelBlockLoopback" xml:space="preserve"><value>حجب حركة الاسترجاع</value></data>
+  <data name="SettingsHelpBlockLoopback" xml:space="preserve"><value>يلتقط حركة الاسترجاع (127.x.x.x / ::1) ويطبّق قواعد العمليات. يمنع الالتفاف عبر الوكلاء المحليين. قد يؤثر على التطبيقات التي تتصل عبر المضيف المحلي.</value></data>
+  <data name="SettingsDescVpn" xml:space="preserve"><value>استثنِ بروتوكول VPN عشان ZoneDefender ميعوقش نفق الشبكة.</value></data>
+  <data name="SettingsHelpVpnRestart" xml:space="preserve"><value>تغيير إعداد VPN بيعيد تشغيل التقاط الحزم — الاتصال بيتحجب لأقل من ثانية.</value></data>
+
+  <!-- VPN presets — protocol names and port numbers stay in English -->
+  <data name="VpnPresetNone" xml:space="preserve"><value>لا شيء</value></data>
+  <data name="VpnPresetIKEv2" xml:space="preserve"><value>IKEv2 / IPSec  —  UDP 500, 4500</value></data>
+  <data name="VpnProvidersIKEv2" xml:space="preserve"><value>ProtonVPN،‏ ExpressVPN،‏ NordVPN،‏ Windows VPN المدمج</value></data>
+  <data name="VpnPresetWireGuard" xml:space="preserve"><value>WireGuard  —  UDP 51820</value></data>
+  <data name="VpnProvidersWireGuard" xml:space="preserve"><value>ProtonVPN،‏ Mullvad،‏ Mozilla VPN (Firefox VPN)</value></data>
+  <data name="VpnPresetOpenVPN" xml:space="preserve"><value>OpenVPN  —  UDP 1194</value></data>
+  <data name="VpnProvidersOpenVPN" xml:space="preserve"><value>ExpressVPN،‏ NordVPN،‏ Private Internet Access،‏ وغيرهم</value></data>
+  <data name="VpnPresetCustom" xml:space="preserve"><value>منافذ تانية:</value></data>
+  <data name="VpnCustomPortsTooltip" xml:space="preserve"><value>أرقام منافذ UDP مفصولة بفواصل، زي: 443,8080</value></data>
+
+  <!-- Rule categories -->
+  <data name="CategoryUnanswered" xml:space="preserve"><value>من غير رد</value></data>
+  <data name="CategorySystem" xml:space="preserve"><value>النظام</value></data>
+  <data name="CategoryApplications" xml:space="preserve"><value>البرامج</value></data>
+
+  <!-- Status -->
+  <data name="StatusConnecting" xml:space="preserve"><value>بيتصل...</value></data>
+
+  <!-- File-not-found dialogs -->
+  <data name="MsgFileNotFoundBody" xml:space="preserve"><value>الملف مش موجود.</value></data>
+  <!-- {0}=process path -->
+  <data name="MsgFileNotFoundDeleteBody" xml:space="preserve"><value>مش لاقي "{0}".
+
+عايز تحذف الإدخال ده؟</value></data>
+
+  <!-- File dialog filters and defaults -->
+  <data name="DialogSelectProcess" xml:space="preserve"><value>اختار البرنامج اللي هتضيف له قاعدة</value></data>
+  <data name="FilterExecutables" xml:space="preserve"><value>ملفات تنفيذية (*.exe)|*.exe</value></data>
+  <data name="FilterJson" xml:space="preserve"><value>ملفات JSON (*.json)|*.json</value></data>
+  <data name="DefaultExportFilename" xml:space="preserve"><value>zonedefender-rules.json</value></data>
+
+  <!-- VPN detected dialog -->
+  <data name="TitleVpnDetected" xml:space="preserve"><value>ZoneDefender — تم اكتشاف VPN</value></data>
+  <!-- {0}=VPN display name, {1}=protocol note e.g. "WireGuard — UDP 51820" -->
+  <data name="VpnDetectedBody" xml:space="preserve"><value>تم اكتشاف {0} على الجهاز ده.
+
+عايز ZoneDefender يسمح بحركة نفق {0} ({1}) عشان ما يتعارضش مع الـ VPN بتاعك؟</value></data>
+  <data name="VpnDetectedSettingsNote" xml:space="preserve"><value>تقدر تغير الإعداد ده في أي وقت من شاشة الإعدادات.</value></data>
+  <data name="ButtonNoThanks" xml:space="preserve"><value>لا، شكراً</value></data>
+  <data name="ButtonAllowTraffic" xml:space="preserve"><value>السماح بالحركة</value></data>
+
+  <!-- Search query construction (prefix + process name + suffix) -->
+  <data name="SearchQueryPrefix" xml:space="preserve"><value>ايه هو </value></data>
+  <data name="SearchQuerySuffix" xml:space="preserve"><value></value></data>
+</root>

@@ -1,0 +1,10 @@
+# Normalize line endings for text files; let Git decide per file.
+* text=auto
+
+# Mark known binary assets so Git never alters them.
+*.dll binary
+*.sys binary
+*.exe binary
+*.ico binary
+*.png binary
+*.jpg binary

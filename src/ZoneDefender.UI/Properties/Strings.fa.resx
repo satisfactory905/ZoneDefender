@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms</value></resheader>
+
+  <!-- Window titles -->
+  <data name="TitleRulesManager" xml:space="preserve"><value>ZoneDefender — مدیریت قوانین</value></data>
+  <data name="TitleSettings" xml:space="preserve"><value>ZoneDefender — تنظیمات</value></data>
+  <data name="TitleAddRule" xml:space="preserve"><value>افزودن قانون</value></data>
+  <data name="TitleNewConnection" xml:space="preserve"><value>ZoneDefender — اتصال جدید</value></data>
+  <data name="TitleFileNotFound" xml:space="preserve"><value>فایل یافت نشد</value></data>
+
+  <!-- Custom title bar tooltips -->
+  <data name="TitleBarMinimize" xml:space="preserve"><value>کوچک کردن</value></data>
+  <data name="TitleBarMaximize" xml:space="preserve"><value>بزرگ کردن</value></data>
+  <data name="TitleBarRestore" xml:space="preserve"><value>بازیابی</value></data>
+  <data name="TitleBarClose" xml:space="preserve"><value>بستن</value></data>
+
+  <!-- Toolbar buttons -->
+  <data name="ButtonAddRule" xml:space="preserve"><value>افزودن قانون</value></data>
+  <data name="ButtonExport" xml:space="preserve"><value>صادر کردن</value></data>
+  <data name="ButtonImport" xml:space="preserve"><value>وارد کردن</value></data>
+  <data name="ButtonBack" xml:space="preserve"><value>بازگشت</value></data>
+  <data name="ToolTipSettings" xml:space="preserve"><value>تنظیمات</value></data>
+
+  <!-- DataGrid columns -->
+  <data name="ColumnProcess" xml:space="preserve"><value>فرآیند</value></data>
+  <data name="ColumnFullPath" xml:space="preserve"><value>مسیر کامل</value></data>
+  <data name="ColumnAction" xml:space="preserve"><value>عملکرد</value></data>
+
+  <!-- Common action buttons -->
+  <data name="ButtonAllow" xml:space="preserve"><value>مجاز</value></data>
+  <data name="ButtonBlock" xml:space="preserve"><value>مسدود</value></data>
+  <data name="ButtonDelete" xml:space="preserve"><value>حذف</value></data>
+  <data name="ButtonCancel" xml:space="preserve"><value>لغو</value></data>
+  <data name="ButtonAdd" xml:space="preserve"><value>افزودن</value></data>
+  <data name="PlaceholderSelect" xml:space="preserve"><value>انتخاب...</value></data>
+
+  <!-- Context menu -->
+  <data name="MenuCopyPath" xml:space="preserve"><value>کپی مسیر</value></data>
+  <data name="MenuOpenContainingFolder" xml:space="preserve"><value>باز کردن پوشه حاوی</value></data>
+  <data name="MenuWhatIsProcess" xml:space="preserve"><value>این فرآیند چیست؟</value></data>
+
+  <!-- Tray icon -->
+  <data name="TrayTooltip" xml:space="preserve"><value>ZoneDefender</value></data>
+  <data name="MenuOpenRulesManager" xml:space="preserve"><value>باز کردن مدیریت قوانین</value></data>
+  <data name="MenuExit" xml:space="preserve"><value>خروج</value></data>
+
+  <!-- Connection popup -->
+  <data name="LinkWhatIsThis" xml:space="preserve"><value>این چیست؟</value></data>
+  <data name="CheckboxRemember" xml:space="preserve"><value>این تنظیم را به خاطر بسپار</value></data>
+  <!-- {0}=address, {1}=port, {2}=protocol -->
+  <data name="PopupConnectionText" xml:space="preserve"><value>تلاش برای اتصال به {0}:{1} ({2})</value></data>
+
+  <!-- Add Rule dialog -->
+  <data name="LabelAction" xml:space="preserve"><value>عملکرد:</value></data>
+
+  <!-- Settings sections -->
+  <data name="SettingsSectionAppearance" xml:space="preserve"><value>ظاهر</value></data>
+  <data name="SettingsSectionLogging" xml:space="preserve"><value>ثبت رویدادها</value></data>
+  <data name="SettingsSectionBlocking" xml:space="preserve"><value>مسدودسازی</value></data>
+  <data name="SettingsSectionVpn" xml:space="preserve"><value>سازگاری با VPN</value></data>
+
+  <!-- Settings labels and help text -->
+  <data name="SettingsThemeLight" xml:space="preserve"><value>روشن</value></data>
+  <data name="SettingsThemeDark" xml:space="preserve"><value>تاریک</value></data>
+  <data name="SettingsLabelLogLevel" xml:space="preserve"><value>سطح گزارش</value></data>
+  <data name="SettingsHelpLogLevel" xml:space="preserve"><value>بلافاصله برای گزارش‌های سرویس و رابط کاربری اعمال می‌شود.</value></data>
+  <data name="SettingsLabelBlockMode" xml:space="preserve"><value>حالت مسدودسازی</value></data>
+  <data name="SettingsHelpBlockMode" xml:space="preserve"><value>رد کردن بلافاصله TCP RST ارسال می‌کند. انداختن بسته‌ها را بی‌صدا دور می‌اندازد (وقفه ۲۰ ثانیه).</value></data>
+  <data name="SettingsBlockingIntro" xml:space="preserve"><value>هر تنظیم فقط برای فرآیندهای مسدودشده اعمال می‌شود.</value></data>
+  <data name="SettingsLabelBlockIcmp" xml:space="preserve"><value>مسدود کردن ICMP خروجی</value></data>
+  <data name="SettingsHelpBlockIcmp" xml:space="preserve"><value>ping، tracert و سایر ابزارهای ICMP را مسدود می‌کند. روی ترافیک TCP یا UDP تأثیر نمی‌گذارد.</value></data>
+  <data name="SettingsLabelBlockLoopback" xml:space="preserve"><value>مسدود کردن ترافیک حلقه برگشتی</value></data>
+  <data name="SettingsHelpBlockLoopback" xml:space="preserve"><value>ترافیک حلقه برگشتی (127.x.x.x / ::1) را ضبط کرده و قوانین فرآیند را اعمال می‌کند. از دور زدن از طریق پراکسی‌های محلی جلوگیری می‌کند. ممکن است بر برنامه‌هایی که از طریق localhost ارتباط برقرار می‌کنند تأثیر بگذارد.</value></data>
+  <data name="SettingsDescVpn" xml:space="preserve"><value>یک پروتکل VPN را حذف کنید تا ZoneDefender در ترافیک تونل آن اختلال ایجاد نکند.</value></data>
+  <data name="SettingsHelpVpnRestart" xml:space="preserve"><value>تغییر پروفایل VPN ضبط بسته‌ها را مجدداً راه‌اندازی می‌کند — اتصالات کمتر از ۱ ثانیه مسدود می‌شوند.</value></data>
+
+  <!-- VPN presets — protocol names and port numbers stay in English -->
+  <data name="VpnPresetNone" xml:space="preserve"><value>هیچ</value></data>
+  <data name="VpnPresetIKEv2" xml:space="preserve"><value>IKEv2 / IPSec  —  UDP 500, 4500</value></data>
+  <data name="VpnProvidersIKEv2" xml:space="preserve"><value>ProtonVPN، ExpressVPN، NordVPN، VPN داخلی ویندوز</value></data>
+  <data name="VpnProvidersWireGuard" xml:space="preserve"><value>ProtonVPN، Mullvad، Mozilla VPN (Firefox VPN)</value></data>
+  <data name="VpnPresetWireGuard" xml:space="preserve"><value>WireGuard  —  UDP 51820</value></data>
+  <data name="VpnPresetOpenVPN" xml:space="preserve"><value>OpenVPN  —  UDP 1194</value></data>
+  <data name="VpnProvidersOpenVPN" xml:space="preserve"><value>ExpressVPN، NordVPN، Private Internet Access و دیگران</value></data>
+  <data name="VpnPresetCustom" xml:space="preserve"><value>پورت‌های سفارشی:</value></data>
+  <data name="VpnCustomPortsTooltip" xml:space="preserve"><value>شماره پورت‌های UDP جداشده با ویرگول، مثلاً 443,8080</value></data>
+
+  <!-- Rule categories -->
+  <data name="CategoryUnanswered" xml:space="preserve"><value>بی‌پاسخ</value></data>
+  <data name="CategorySystem" xml:space="preserve"><value>سیستم</value></data>
+  <data name="CategoryApplications" xml:space="preserve"><value>برنامه‌ها</value></data>
+
+  <!-- Status -->
+  <data name="StatusConnecting" xml:space="preserve"><value>در حال اتصال...</value></data>
+
+  <!-- File-not-found dialogs -->
+  <data name="MsgFileNotFoundBody" xml:space="preserve"><value>فایل فرآیند یافت نشد.</value></data>
+  <!-- {0}=process path -->
+  <data name="MsgFileNotFoundDeleteBody" xml:space="preserve"><value>«{0}» یافت نشد.
+
+آیا می‌خواهید این مورد را حذف کنید؟</value></data>
+
+  <!-- File dialog filters and defaults -->
+  <data name="DialogSelectProcess" xml:space="preserve"><value>فرآیند را برای افزودن قانون انتخاب کنید</value></data>
+  <data name="FilterExecutables" xml:space="preserve"><value>فایل‌های اجرایی (*.exe)|*.exe</value></data>
+  <data name="FilterJson" xml:space="preserve"><value>فایل‌های JSON (*.json)|*.json</value></data>
+  <data name="DefaultExportFilename" xml:space="preserve"><value>zonedefender-rules.json</value></data>
+
+  <!-- VPN detected dialog -->
+  <data name="TitleVpnDetected" xml:space="preserve"><value>ZoneDefender — VPN شناسایی شد</value></data>
+  <!-- {0}=VPN display name, {1}=protocol note e.g. "WireGuard — UDP 51820" -->
+  <data name="VpnDetectedBody" xml:space="preserve"><value>{0} روی این سیستم شناسایی شد.
+
+آیا می‌خواهید ZoneDefender ترافیک تونل {0} ({1}) را مجاز بشمارد تا از تداخل با VPN شما جلوگیری شود؟</value></data>
+  <data name="VpnDetectedSettingsNote" xml:space="preserve"><value>می‌توانید این تنظیم را هر زمان از صفحه تنظیمات تغییر دهید.</value></data>
+  <data name="ButtonNoThanks" xml:space="preserve"><value>نه، متشکرم</value></data>
+  <data name="ButtonAllowTraffic" xml:space="preserve"><value>مجاز کردن ترافیک</value></data>
+
+  <!-- Search query construction (prefix + process name + suffix) -->
+  <data name="SearchQueryPrefix" xml:space="preserve"><value></value></data>
+  <data name="SearchQuerySuffix" xml:space="preserve"><value> چیست</value></data>
+</root>

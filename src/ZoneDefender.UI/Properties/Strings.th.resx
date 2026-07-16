@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms</value></resheader>
+
+  <!-- Window titles -->
+  <data name="TitleRulesManager" xml:space="preserve"><value>ZoneDefender — ตัวจัดการกฎ</value></data>
+  <data name="TitleSettings" xml:space="preserve"><value>ZoneDefender — การตั้งค่า</value></data>
+  <data name="TitleAddRule" xml:space="preserve"><value>เพิ่มกฎ</value></data>
+  <data name="TitleNewConnection" xml:space="preserve"><value>ZoneDefender — การเชื่อมต่อใหม่</value></data>
+  <data name="TitleFileNotFound" xml:space="preserve"><value>ไม่พบไฟล์</value></data>
+
+  <!-- Custom title bar tooltips -->
+  <data name="TitleBarMinimize" xml:space="preserve"><value>ย่อขนาด</value></data>
+  <data name="TitleBarMaximize" xml:space="preserve"><value>ขยายเต็มจอ</value></data>
+  <data name="TitleBarRestore" xml:space="preserve"><value>คืนค่า</value></data>
+  <data name="TitleBarClose" xml:space="preserve"><value>ปิด</value></data>
+
+  <!-- Toolbar buttons -->
+  <data name="ButtonAddRule" xml:space="preserve"><value>เพิ่มกฎ</value></data>
+  <data name="ButtonExport" xml:space="preserve"><value>ส่งออก</value></data>
+  <data name="ButtonImport" xml:space="preserve"><value>นำเข้า</value></data>
+  <data name="ButtonBack" xml:space="preserve"><value>ย้อนกลับ</value></data>
+  <data name="ToolTipSettings" xml:space="preserve"><value>การตั้งค่า</value></data>
+
+  <!-- DataGrid columns -->
+  <data name="ColumnProcess" xml:space="preserve"><value>กระบวนการ</value></data>
+  <data name="ColumnFullPath" xml:space="preserve"><value>เส้นทางเต็ม</value></data>
+  <data name="ColumnAction" xml:space="preserve"><value>การดำเนินการ</value></data>
+
+  <!-- Common action buttons -->
+  <data name="ButtonAllow" xml:space="preserve"><value>อนุญาต</value></data>
+  <data name="ButtonBlock" xml:space="preserve"><value>บล็อก</value></data>
+  <data name="ButtonDelete" xml:space="preserve"><value>ลบ</value></data>
+  <data name="ButtonCancel" xml:space="preserve"><value>ยกเลิก</value></data>
+  <data name="ButtonAdd" xml:space="preserve"><value>เพิ่ม</value></data>
+  <data name="PlaceholderSelect" xml:space="preserve"><value>เลือก...</value></data>
+
+  <!-- Context menu -->
+  <data name="MenuCopyPath" xml:space="preserve"><value>คัดลอกเส้นทาง</value></data>
+  <data name="MenuOpenContainingFolder" xml:space="preserve"><value>เปิดโฟลเดอร์ที่บรรจุ</value></data>
+  <data name="MenuWhatIsProcess" xml:space="preserve"><value>กระบวนการนี้คืออะไร?</value></data>
+
+  <!-- Tray icon -->
+  <data name="TrayTooltip" xml:space="preserve"><value>ZoneDefender</value></data>
+  <data name="MenuOpenRulesManager" xml:space="preserve"><value>เปิดตัวจัดการกฎ</value></data>
+  <data name="MenuExit" xml:space="preserve"><value>ออก</value></data>
+
+  <!-- Connection popup -->
+  <data name="LinkWhatIsThis" xml:space="preserve"><value>นี่คืออะไร?</value></data>
+  <data name="CheckboxRemember" xml:space="preserve"><value>จดจำการตั้งค่านี้</value></data>
+  <!-- {0}=address, {1}=port, {2}=protocol -->
+  <data name="PopupConnectionText" xml:space="preserve"><value>กำลังพยายามเชื่อมต่อไปยัง {0}:{1} ({2})</value></data>
+
+  <!-- Add Rule dialog -->
+  <data name="LabelAction" xml:space="preserve"><value>การดำเนินการ:</value></data>
+
+  <!-- Settings sections -->
+  <data name="SettingsSectionAppearance" xml:space="preserve"><value>รูปลักษณ์</value></data>
+  <data name="SettingsSectionLogging" xml:space="preserve"><value>การบันทึกบันทึก</value></data>
+  <data name="SettingsSectionBlocking" xml:space="preserve"><value>การบล็อก</value></data>
+  <data name="SettingsSectionVpn" xml:space="preserve"><value>ความเข้ากันได้ของ VPN</value></data>
+
+  <!-- Settings labels and help text -->
+  <data name="SettingsThemeLight" xml:space="preserve"><value>สว่าง</value></data>
+  <data name="SettingsThemeDark" xml:space="preserve"><value>มืด</value></data>
+  <data name="SettingsLabelLogLevel" xml:space="preserve"><value>ระดับบันทึก</value></data>
+  <data name="SettingsHelpLogLevel" xml:space="preserve"><value>มีผลทันทีสำหรับบันทึกของบริการและส่วนติดต่อผู้ใช้</value></data>
+  <data name="SettingsLabelBlockMode" xml:space="preserve"><value>โหมดบล็อก</value></data>
+  <data name="SettingsHelpBlockMode" xml:space="preserve"><value>ปฏิเสธจะส่ง TCP RST ทันที วางจะทิ้งแพ็กเก็ตแบบเงียบ (หมดเวลา 20 วินาที)</value></data>
+  <data name="SettingsBlockingIntro" xml:space="preserve"><value>การตั้งค่าแต่ละรายการใช้กับกระบวนการที่ถูกบล็อกเท่านั้น</value></data>
+  <data name="SettingsLabelBlockIcmp" xml:space="preserve"><value>บล็อก ICMP ขาออก</value></data>
+  <data name="SettingsHelpBlockIcmp" xml:space="preserve"><value>บล็อก ping, tracert และเครื่องมือ ICMP อื่นๆ ไม่ส่งผลต่อการรับส่งข้อมูล TCP หรือ UDP</value></data>
+  <data name="SettingsLabelBlockLoopback" xml:space="preserve"><value>บล็อกการรับส่งข้อมูลแบบ Loopback</value></data>
+  <data name="SettingsHelpBlockLoopback" xml:space="preserve"><value>จับการรับส่งข้อมูลแบบ loopback (127.x.x.x / ::1) และใช้กฎกระบวนการ ป้องกันการหลีกเลี่ยงผ่านพร็อกซีภายในเครื่อง อาจส่งผลต่อแอปที่สื่อสารผ่าน localhost</value></data>
+  <data name="SettingsDescVpn" xml:space="preserve"><value>ยกเว้นโปรโตคอล VPN เพื่อไม่ให้ ZoneDefender รบกวนการรับส่งข้อมูลในอุโมงค์</value></data>
+  <data name="SettingsHelpVpnRestart" xml:space="preserve"><value>การเปลี่ยนโปรไฟล์ VPN จะรีสตาร์ทการจับแพ็กเก็ต — การเชื่อมต่อถูกบล็อกน้อยกว่า 1 วินาที</value></data>
+
+  <!-- VPN presets — protocol names and port numbers stay in English -->
+  <data name="VpnPresetNone" xml:space="preserve"><value>ไม่มี</value></data>
+  <data name="VpnPresetIKEv2" xml:space="preserve"><value>IKEv2 / IPSec  —  UDP 500, 4500</value></data>
+  <data name="VpnProvidersIKEv2" xml:space="preserve"><value>ProtonVPN, ExpressVPN, NordVPN, VPN ในตัวของ Windows</value></data>
+  <data name="VpnPresetWireGuard" xml:space="preserve"><value>WireGuard  —  UDP 51820</value></data>
+  <data name="VpnProvidersWireGuard" xml:space="preserve"><value>ProtonVPN, Mullvad, Mozilla VPN (Firefox VPN)</value></data>
+  <data name="VpnPresetOpenVPN" xml:space="preserve"><value>OpenVPN  —  UDP 1194</value></data>
+  <data name="VpnProvidersOpenVPN" xml:space="preserve"><value>ExpressVPN, NordVPN, Private Internet Access และอื่นๆ</value></data>
+  <data name="VpnPresetCustom" xml:space="preserve"><value>พอร์ตที่กำหนดเอง:</value></data>
+  <data name="VpnCustomPortsTooltip" xml:space="preserve"><value>หมายเลขพอร์ต UDP คั่นด้วยเครื่องหมายจุลภาค เช่น 443,8080</value></data>
+
+  <!-- Rule categories -->
+  <data name="CategoryUnanswered" xml:space="preserve"><value>ไม่ได้รับการตอบ</value></data>
+  <data name="CategorySystem" xml:space="preserve"><value>ระบบ</value></data>
+  <data name="CategoryApplications" xml:space="preserve"><value>แอปพลิเคชัน</value></data>
+
+  <!-- Status -->
+  <data name="StatusConnecting" xml:space="preserve"><value>กำลังเชื่อมต่อ...</value></data>
+
+  <!-- File-not-found dialogs -->
+  <data name="MsgFileNotFoundBody" xml:space="preserve"><value>ไม่พบไฟล์กระบวนการ</value></data>
+  <!-- {0}=process path -->
+  <data name="MsgFileNotFoundDeleteBody" xml:space="preserve"><value>ไม่พบ "{0}"
+
+คุณต้องการลบรายการนี้หรือไม่?</value></data>
+
+  <!-- File dialog filters and defaults -->
+  <data name="DialogSelectProcess" xml:space="preserve"><value>เลือกกระบวนการเพื่อเพิ่มกฎ</value></data>
+  <data name="FilterExecutables" xml:space="preserve"><value>ไฟล์ที่ปฏิบัติการได้ (*.exe)|*.exe</value></data>
+  <data name="FilterJson" xml:space="preserve"><value>ไฟล์ JSON (*.json)|*.json</value></data>
+  <data name="DefaultExportFilename" xml:space="preserve"><value>zonedefender-rules.json</value></data>
+
+  <!-- VPN detected dialog -->
+  <data name="TitleVpnDetected" xml:space="preserve"><value>ZoneDefender — ตรวจพบ VPN</value></data>
+  <!-- {0}=VPN display name, {1}=protocol note e.g. "WireGuard — UDP 51820" -->
+  <data name="VpnDetectedBody" xml:space="preserve"><value>ตรวจพบ {0} บนระบบนี้
+
+คุณต้องการให้ ZoneDefender อนุญาตการรับส่งข้อมูลของอุโมงค์ {0} ({1}) เพื่อป้องกันการรบกวน VPN ของคุณหรือไม่?</value></data>
+  <data name="VpnDetectedSettingsNote" xml:space="preserve"><value>คุณสามารถแก้ไขการตั้งค่านี้ได้ทุกเมื่อในหน้าจอการตั้งค่า</value></data>
+  <data name="ButtonNoThanks" xml:space="preserve"><value>ไม่ขอบคุณ</value></data>
+  <data name="ButtonAllowTraffic" xml:space="preserve"><value>อนุญาตการรับส่งข้อมูล</value></data>
+
+  <!-- Search query construction (prefix + process name + suffix) -->
+  <data name="SearchQueryPrefix" xml:space="preserve"><value></value></data>
+  <data name="SearchQuerySuffix" xml:space="preserve"><value> คืออะไร</value></data>
+</root>

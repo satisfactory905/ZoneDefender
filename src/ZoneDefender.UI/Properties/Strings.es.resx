@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms</value></resheader>
+
+  <!-- Window titles -->
+  <data name="TitleRulesManager" xml:space="preserve"><value>ZoneDefender — Administrador de reglas</value></data>
+  <data name="TitleSettings" xml:space="preserve"><value>ZoneDefender — Configuración</value></data>
+  <data name="TitleAddRule" xml:space="preserve"><value>Agregar regla</value></data>
+  <data name="TitleNewConnection" xml:space="preserve"><value>ZoneDefender — Nueva conexión</value></data>
+  <data name="TitleFileNotFound" xml:space="preserve"><value>Archivo no encontrado</value></data>
+
+  <!-- Custom title bar tooltips -->
+  <data name="TitleBarMinimize" xml:space="preserve"><value>Minimizar</value></data>
+  <data name="TitleBarMaximize" xml:space="preserve"><value>Maximizar</value></data>
+  <data name="TitleBarRestore" xml:space="preserve"><value>Restaurar</value></data>
+  <data name="TitleBarClose" xml:space="preserve"><value>Cerrar</value></data>
+
+  <!-- Toolbar buttons -->
+  <data name="ButtonAddRule" xml:space="preserve"><value>Agregar regla</value></data>
+  <data name="ButtonExport" xml:space="preserve"><value>Exportar</value></data>
+  <data name="ButtonImport" xml:space="preserve"><value>Importar</value></data>
+  <data name="ButtonBack" xml:space="preserve"><value>Volver</value></data>
+  <data name="ToolTipSettings" xml:space="preserve"><value>Configuración</value></data>
+
+  <!-- DataGrid columns -->
+  <data name="ColumnProcess" xml:space="preserve"><value>Proceso</value></data>
+  <data name="ColumnFullPath" xml:space="preserve"><value>Ruta completa</value></data>
+  <data name="ColumnAction" xml:space="preserve"><value>Acción</value></data>
+
+  <!-- Common action buttons -->
+  <data name="ButtonAllow" xml:space="preserve"><value>Permitir</value></data>
+  <data name="ButtonBlock" xml:space="preserve"><value>Bloquear</value></data>
+  <data name="ButtonDelete" xml:space="preserve"><value>Eliminar</value></data>
+  <data name="ButtonCancel" xml:space="preserve"><value>Cancelar</value></data>
+  <data name="ButtonAdd" xml:space="preserve"><value>Agregar</value></data>
+  <data name="PlaceholderSelect" xml:space="preserve"><value>Seleccionar...</value></data>
+
+  <!-- Context menu -->
+  <data name="MenuCopyPath" xml:space="preserve"><value>Copiar ruta</value></data>
+  <data name="MenuOpenContainingFolder" xml:space="preserve"><value>Abrir carpeta contenedora</value></data>
+  <data name="MenuWhatIsProcess" xml:space="preserve"><value>¿Qué es este proceso?</value></data>
+
+  <!-- Tray icon -->
+  <data name="TrayTooltip" xml:space="preserve"><value>ZoneDefender</value></data>
+  <data name="MenuOpenRulesManager" xml:space="preserve"><value>Abrir administrador de reglas</value></data>
+  <data name="MenuExit" xml:space="preserve"><value>Salir</value></data>
+
+  <!-- Connection popup -->
+  <data name="LinkWhatIsThis" xml:space="preserve"><value>¿Qué es esto?</value></data>
+  <data name="CheckboxRemember" xml:space="preserve"><value>Recordar esta configuración</value></data>
+  <!-- {0}=address, {1}=port, {2}=protocol -->
+  <data name="PopupConnectionText" xml:space="preserve"><value>Intentando conectarse a {0}:{1} ({2})</value></data>
+
+  <!-- Add Rule dialog -->
+  <data name="LabelAction" xml:space="preserve"><value>Acción:</value></data>
+
+  <!-- Settings sections -->
+  <data name="SettingsSectionAppearance" xml:space="preserve"><value>APARIENCIA</value></data>
+  <data name="SettingsSectionLogging" xml:space="preserve"><value>REGISTRO</value></data>
+  <data name="SettingsSectionBlocking" xml:space="preserve"><value>BLOQUEO</value></data>
+  <data name="SettingsSectionVpn" xml:space="preserve"><value>COMPATIBILIDAD VPN</value></data>
+
+  <!-- Settings labels and help text -->
+  <data name="SettingsThemeLight" xml:space="preserve"><value>Claro</value></data>
+  <data name="SettingsThemeDark" xml:space="preserve"><value>Oscuro</value></data>
+  <data name="SettingsLabelLogLevel" xml:space="preserve"><value>Nivel de registro</value></data>
+  <data name="SettingsHelpLogLevel" xml:space="preserve"><value>Se aplica de inmediato a los registros del servicio y la interfaz.</value></data>
+  <data name="SettingsLabelBlockMode" xml:space="preserve"><value>Modo de bloqueo</value></data>
+  <data name="SettingsHelpBlockMode" xml:space="preserve"><value>Rechazar envía TCP RST inmediatamente. Descartar ignora los paquetes en silencio (20 s de espera).</value></data>
+  <data name="SettingsBlockingIntro" xml:space="preserve"><value>Cada ajuste solo se aplica a los procesos bloqueados.</value></data>
+  <data name="SettingsLabelBlockIcmp" xml:space="preserve"><value>Bloquear ICMP saliente</value></data>
+  <data name="SettingsHelpBlockIcmp" xml:space="preserve"><value>Bloquea ping, tracert y otras herramientas ICMP. No afecta al tráfico TCP ni UDP.</value></data>
+  <data name="SettingsLabelBlockLoopback" xml:space="preserve"><value>Bloquear tráfico de bucle invertido</value></data>
+  <data name="SettingsHelpBlockLoopback" xml:space="preserve"><value>Captura el tráfico de bucle invertido (127.x.x.x / ::1) y aplica las reglas de proceso. Previene evasiones a través de proxies locales. Puede afectar a las aplicaciones que se comunican a través de localhost.</value></data>
+  <data name="SettingsDescVpn" xml:space="preserve"><value>Excluye un protocolo VPN para que ZoneDefender no interfiera con su tráfico de túnel.</value></data>
+  <data name="SettingsHelpVpnRestart" xml:space="preserve"><value>Cambiar la configuración VPN reinicia la captura de paquetes — las conexiones se bloquean por menos de 1 segundo.</value></data>
+
+  <!-- VPN presets — protocol names and port numbers stay in English -->
+  <data name="VpnPresetNone" xml:space="preserve"><value>Ninguno</value></data>
+  <data name="VpnPresetIKEv2" xml:space="preserve"><value>IKEv2 / IPSec  —  UDP 500, 4500</value></data>
+  <data name="VpnProvidersIKEv2" xml:space="preserve"><value>ProtonVPN, ExpressVPN, NordVPN, VPN integrada de Windows</value></data>
+  <data name="VpnPresetWireGuard" xml:space="preserve"><value>WireGuard  —  UDP 51820</value></data>
+  <data name="VpnProvidersWireGuard" xml:space="preserve"><value>ProtonVPN, Mullvad, Mozilla VPN (Firefox VPN)</value></data>
+  <data name="VpnPresetOpenVPN" xml:space="preserve"><value>OpenVPN  —  UDP 1194</value></data>
+  <data name="VpnProvidersOpenVPN" xml:space="preserve"><value>ExpressVPN, NordVPN, Private Internet Access y otros</value></data>
+  <data name="VpnPresetCustom" xml:space="preserve"><value>Puertos personalizados:</value></data>
+  <data name="VpnCustomPortsTooltip" xml:space="preserve"><value>Números de puerto UDP separados por comas, p. ej. 443,8080</value></data>
+
+  <!-- Rule categories -->
+  <data name="CategoryUnanswered" xml:space="preserve"><value>Sin respuesta</value></data>
+  <data name="CategorySystem" xml:space="preserve"><value>Sistema</value></data>
+  <data name="CategoryApplications" xml:space="preserve"><value>Aplicaciones</value></data>
+
+  <!-- Status -->
+  <data name="StatusConnecting" xml:space="preserve"><value>Conectando...</value></data>
+
+  <!-- File-not-found dialogs -->
+  <data name="MsgFileNotFoundBody" xml:space="preserve"><value>No se encontró el archivo del proceso.</value></data>
+  <!-- {0}=process path -->
+  <data name="MsgFileNotFoundDeleteBody" xml:space="preserve"><value>No se encontró «{0}».
+
+¿Desea eliminar esta entrada?</value></data>
+
+  <!-- File dialog filters and defaults -->
+  <data name="DialogSelectProcess" xml:space="preserve"><value>Seleccionar proceso para agregar regla</value></data>
+  <data name="FilterExecutables" xml:space="preserve"><value>Archivos ejecutables (*.exe)|*.exe</value></data>
+  <data name="FilterJson" xml:space="preserve"><value>Archivos JSON (*.json)|*.json</value></data>
+  <data name="DefaultExportFilename" xml:space="preserve"><value>zonedefender-rules.json</value></data>
+
+  <!-- VPN detected dialog -->
+  <data name="TitleVpnDetected" xml:space="preserve"><value>ZoneDefender — VPN detectada</value></data>
+  <!-- {0}=VPN display name, {1}=protocol note e.g. "WireGuard — UDP 51820" -->
+  <data name="VpnDetectedBody" xml:space="preserve"><value>Se detectó {0} en este sistema.
+
+¿Desea que ZoneDefender permita el tráfico del túnel {0} ({1}) para evitar interferencias con su VPN?</value></data>
+  <data name="VpnDetectedSettingsNote" xml:space="preserve"><value>Puede modificar esta configuración en cualquier momento en la pantalla de Configuración.</value></data>
+  <data name="ButtonNoThanks" xml:space="preserve"><value>No, gracias</value></data>
+  <data name="ButtonAllowTraffic" xml:space="preserve"><value>Permitir tráfico</value></data>
+
+  <!-- Search query construction (prefix + process name + suffix) -->
+  <data name="SearchQueryPrefix" xml:space="preserve"><value>Qué es </value></data>
+  <data name="SearchQuerySuffix" xml:space="preserve"><value></value></data>
+</root>

@@ -1,0 +1,54 @@
+<Window x:Class="ZoneDefender.UI.Views.ConnectionPopup"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:res="clr-namespace:ZoneDefender.UI.Properties"
+        Title="{x:Static res:Strings.TitleNewConnection}"
+        FocusManager.FocusedElement="{Binding ElementName=AllowButton}"
+        Width="480" SizeToContent="Height"
+        WindowStartupLocation="CenterScreen"
+        Topmost="True" ResizeMode="NoResize"
+        WindowStyle="ToolWindow">
+    <Border BorderBrush="{DynamicResource ToolbarBorderBrush}" BorderThickness="1">
+    <DockPanel>
+        <!-- Custom title bar (shown only when ExperimentFlags.UseCustomTitleBar = true) -->
+        <Border x:Name="CustomTitleBar" DockPanel.Dock="Top" Height="32"
+                Visibility="Collapsed"
+                Background="{DynamicResource TitleBarBackgroundBrush}">
+            <DockPanel>
+                <Image Source="../Assets/app.ico" Width="16" Height="16"
+                       Margin="8,0,6,0" DockPanel.Dock="Left" VerticalAlignment="Center"
+                       RenderOptions.BitmapScalingMode="HighQuality"
+                       FlowDirection="LeftToRight"/>
+                <TextBlock Text="{Binding Title, RelativeSource={RelativeSource AncestorType=Window}}"
+                           DockPanel.Dock="Left" VerticalAlignment="Center"
+                           Foreground="{DynamicResource TitleBarForegroundBrush}"/>
+                <Button Content="&#xE8BB;" ToolTip="{x:Static res:Strings.TitleBarClose}"
+                        AutomationProperties.Name="{x:Static res:Strings.TitleBarClose}"
+                        DockPanel.Dock="Right"
+                        Style="{StaticResource TitleBarCloseButtonStyle}"
+                        Click="TitleBar_CloseClick"/>
+                <Rectangle/>
+            </DockPanel>
+        </Border>
+
+        <StackPanel Margin="20">
+        <StackPanel Orientation="Horizontal" Margin="0,0,0,12">
+            <Image x:Name="AppIcon" Width="48" Height="48" Margin="0,0,12,0" VerticalAlignment="Top" FlowDirection="LeftToRight"/>
+            <StackPanel>
+                <TextBlock x:Name="ProcessNameText" FontSize="16" FontWeight="Bold" FlowDirection="LeftToRight"/>
+                <TextBlock x:Name="ProcessPathText" Foreground="{DynamicResource GroupHeaderBrush}" TextWrapping="Wrap" MaxWidth="360" FlowDirection="LeftToRight"/>
+            </StackPanel>
+        </StackPanel>
+        <TextBlock x:Name="ConnectionText" Margin="0,0,0,8" FlowDirection="LeftToRight"/>
+        <TextBlock Margin="0,0,0,16">
+            <Hyperlink x:Name="WhatIsThisLink" Click="WhatIsThisLink_Click"><Run Text="{x:Static res:Strings.LinkWhatIsThis}"/></Hyperlink>
+        </TextBlock>
+        <CheckBox x:Name="RememberCheckBox" Content="{x:Static res:Strings.CheckboxRemember}" IsChecked="True" Margin="0,0,0,16" TabIndex="2"/>
+        <StackPanel Orientation="Horizontal" HorizontalAlignment="Right">
+            <Button Content="{x:Static res:Strings.ButtonBlock}" Width="80" Margin="0,0,8,0" Click="Block_Click" Background="{DynamicResource BlockButtonBrush}" HorizontalContentAlignment="Center" TabIndex="1"/>
+            <Button x:Name="AllowButton" Content="{x:Static res:Strings.ButtonAllow}" Width="80" Click="Allow_Click" Background="{DynamicResource AllowButtonBrush}" HorizontalContentAlignment="Center" TabIndex="0"/>
+        </StackPanel>
+    </StackPanel>
+    </DockPanel>
+    </Border>
+</Window>

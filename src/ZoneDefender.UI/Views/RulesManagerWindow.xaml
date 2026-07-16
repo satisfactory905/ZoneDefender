@@ -1,0 +1,407 @@
+<Window x:Class="ZoneDefender.UI.Views.RulesManagerWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:models="clr-namespace:ZoneDefender.Core.Models;assembly=ZoneDefender.Core"
+        xmlns:vm="clr-namespace:ZoneDefender.UI.ViewModels"
+        xmlns:converters="clr-namespace:ZoneDefender.UI.Converters"
+        xmlns:res="clr-namespace:ZoneDefender.UI.Properties"
+        Title="{Binding WindowTitle}"
+        Width="900" Height="550"
+        WindowStartupLocation="CenterScreen">
+    <Window.Resources>
+        <BooleanToVisibilityConverter x:Key="BoolToVis"/>
+        <converters:EnumToBoolConverter x:Key="EnumToBool"/>
+        <!-- Indented help text styles: margin flips for RTL -->
+        <Style x:Key="HelpIndent110" TargetType="TextBlock">
+            <Setter Property="Margin" Value="110,0,0,0"/>
+            <Style.Triggers>
+                <DataTrigger Binding="{Binding FlowDirection, RelativeSource={RelativeSource AncestorType=Window}}" Value="RightToLeft">
+                    <Setter Property="Margin" Value="0,0,110,0"/>
+                </DataTrigger>
+            </Style.Triggers>
+        </Style>
+        <Style x:Key="HelpIndent18" TargetType="TextBlock">
+            <Setter Property="Margin" Value="18,1,0,0"/>
+            <Style.Triggers>
+                <DataTrigger Binding="{Binding FlowDirection, RelativeSource={RelativeSource AncestorType=Window}}" Value="RightToLeft">
+                    <Setter Property="Margin" Value="0,1,18,0"/>
+                </DataTrigger>
+            </Style.Triggers>
+        </Style>
+    </Window.Resources>
+    <Border BorderBrush="{DynamicResource ToolbarBorderBrush}" BorderThickness="1">
+    <DockPanel>
+
+        <!-- Custom title bar (shown only when ExperimentFlags.UseCustomTitleBar = true) -->
+        <Border x:Name="CustomTitleBar" DockPanel.Dock="Top" Height="32"
+                Visibility="Collapsed"
+                Background="{DynamicResource TitleBarBackgroundBrush}">
+            <DockPanel>
+                <!-- Icon + title (draggable region — no IsHitTestVisibleInChrome override) -->
+                <Image Source="../Assets/app.ico" Width="16" Height="16"
+                       Margin="8,0,6,0" DockPanel.Dock="Left" VerticalAlignment="Center"
+                       RenderOptions.BitmapScalingMode="HighQuality"
+                       FlowDirection="LeftToRight"/>
+                <TextBlock Text="{Binding Title, RelativeSource={RelativeSource AncestorType=Window}}"
+                           DockPanel.Dock="Left" VerticalAlignment="Center"
+                           Foreground="{DynamicResource TitleBarForegroundBrush}"/>
+
+                <!-- Min / Max / Close buttons (right side) -->
+                <StackPanel DockPanel.Dock="Right" Orientation="Horizontal" VerticalAlignment="Stretch">
+                    <!-- Minimize -->
+                    <Button Content="&#xE921;" ToolTip="{x:Static res:Strings.TitleBarMinimize}"
+                            AutomationProperties.Name="{x:Static res:Strings.TitleBarMinimize}"
+                            Style="{StaticResource TitleBarButtonStyle}"
+                            Click="TitleBar_MinimizeClick"/>
+                    <!-- Maximize / Restore (content and accessible name toggle with WindowState) -->
+                    <Button ToolTip="{x:Static res:Strings.TitleBarMaximize}"
+                            AutomationProperties.Name="{x:Static res:Strings.TitleBarMaximize}"
+                            Click="TitleBar_MaximizeClick">
+                        <Button.Style>
+                            <Style TargetType="Button" BasedOn="{StaticResource TitleBarButtonStyle}">
+                                <Setter Property="Content" Value="&#xE922;"/>
+                                <Style.Triggers>
+                                    <DataTrigger Binding="{Binding WindowState, RelativeSource={RelativeSource AncestorType=Window}}"
+                                                 Value="Maximized">
+                                        <Setter Property="Content"                Value="&#xE923;"/>
+                                        <Setter Property="ToolTip"                Value="{x:Static res:Strings.TitleBarRestore}"/>
+                                        <Setter Property="AutomationProperties.Name" Value="{x:Static res:Strings.TitleBarRestore}"/>
+                                    </DataTrigger>
+                                </Style.Triggers>
+                            </Style>
+                        </Button.Style>
+                    </Button>
+                    <!-- Close -->
+                    <Button Content="&#xE8BB;" ToolTip="{x:Static res:Strings.TitleBarClose}"
+                            AutomationProperties.Name="{x:Static res:Strings.TitleBarClose}"
+                            Style="{StaticResource TitleBarCloseButtonStyle}"
+                            Click="TitleBar_CloseClick"/>
+                </StackPanel>
+
+                <!-- Spacer fills remaining drag region -->
+                <Rectangle/>
+            </DockPanel>
+        </Border>
+
+        <!-- Rules-mode toolbar: Add Rule | Export | Import | (spacer) | ⚙ -->
+        <Border DockPanel.Dock="Top"
+                Visibility="{Binding IsRulesViewVisible, Converter={StaticResource BoolToVis}}"
+                Background="{DynamicResource ToolbarBackgroundBrush}"
+                BorderBrush="{DynamicResource ToolbarBorderBrush}"
+                BorderThickness="0,0,0,1" Padding="2,2">
+            <DockPanel LastChildFill="False">
+                <Button Content="{x:Static res:Strings.ButtonAddRule}" Command="{Binding AddRuleCommand}" Margin="2" DockPanel.Dock="Left"/>
+                <Rectangle DockPanel.Dock="Left" Width="1" Margin="4,3" Fill="{DynamicResource {x:Static SystemColors.ControlDarkBrushKey}}"/>
+                <Button Content="{x:Static res:Strings.ButtonExport}" Command="{Binding ExportRulesCommand}" Margin="2" DockPanel.Dock="Left"/>
+                <Button Content="{x:Static res:Strings.ButtonImport}" Command="{Binding ImportRulesCommand}" Margin="2" DockPanel.Dock="Left"/>
+                <Button Content="⚙" Command="{Binding OpenSettingsCommand}" Margin="2" DockPanel.Dock="Right"
+                        ToolTip="{x:Static res:Strings.ToolTipSettings}" FontSize="13" Padding="6,2"/>
+            </DockPanel>
+        </Border>
+
+        <!-- Settings-mode toolbar: ← Back | (centered "Settings" label) -->
+        <Border DockPanel.Dock="Top"
+                Visibility="{Binding IsSettingsOpen, Converter={StaticResource BoolToVis}}"
+                Background="{DynamicResource ToolbarBackgroundBrush}"
+                BorderBrush="{DynamicResource ToolbarBorderBrush}"
+                BorderThickness="0,0,0,1" Padding="2,2">
+            <DockPanel>
+                <Button Command="{Binding CloseSettingsCommand}" Margin="2" DockPanel.Dock="Left">
+                    <StackPanel Orientation="Horizontal">
+                        <TextBlock VerticalAlignment="Center">
+                            <TextBlock.Style>
+                                <Style TargetType="TextBlock">
+                                    <Setter Property="Text" Value="← "/>
+                                    <Style.Triggers>
+                                        <DataTrigger Binding="{Binding FlowDirection, RelativeSource={RelativeSource AncestorType=Window}}" Value="RightToLeft">
+                                            <Setter Property="Text" Value="→ "/>
+                                        </DataTrigger>
+                                    </Style.Triggers>
+                                </Style>
+                            </TextBlock.Style>
+                        </TextBlock>
+                        <TextBlock Text="{x:Static res:Strings.ButtonBack}" VerticalAlignment="Center"/>
+                    </StackPanel>
+                </Button>
+            </DockPanel>
+        </Border>
+
+        <!-- Content area: Grid lets both children occupy the same space; only one is visible at a time -->
+        <Grid>
+            <!-- Rules content (tab strip + data grids) -->
+            <DataGrid x:Name="RulesGrid"
+                      Visibility="{Binding IsRulesViewVisible, Converter={StaticResource BoolToVis}}"
+                      ItemsSource="{Binding RulesView}" AutoGenerateColumns="False"
+                      CanUserAddRows="False" CanUserDeleteRows="False"
+                      VirtualizingPanel.IsVirtualizingWhenGrouping="False"
+                      RowBackground="{DynamicResource DataGridRowBackgroundBrush}"
+                      Sorting="DataGrid_Sorting">
+                <DataGrid.Resources>
+                    <!-- Override the system window brush so ComboBox popup background
+                         follows the theme. Color (not Brush) allows DynamicResource binding
+                         that updates live when the theme dictionary is swapped. -->
+                    <SolidColorBrush x:Key="{x:Static SystemColors.WindowBrushKey}"
+                                     Color="{DynamicResource InputBackgroundColor}"/>
+                    <Style TargetType="ComboBoxItem">
+                        <Setter Property="Background" Value="{DynamicResource InputBackgroundBrush}"/>
+                        <Setter Property="Foreground" Value="{DynamicResource InputForegroundBrush}"/>
+                    </Style>
+                </DataGrid.Resources>
+                        <DataGrid.GroupStyle>
+                            <GroupStyle>
+                                <GroupStyle.ContainerStyle>
+                                    <Style TargetType="{x:Type GroupItem}">
+                                        <Setter Property="Template">
+                                            <Setter.Value>
+                                                <ControlTemplate TargetType="{x:Type GroupItem}">
+                                                    <StackPanel>
+                                                        <ContentPresenter/>
+                                                        <ItemsPresenter/>
+                                                    </StackPanel>
+                                                </ControlTemplate>
+                                            </Setter.Value>
+                                        </Setter>
+                                    </Style>
+                                </GroupStyle.ContainerStyle>
+                                <GroupStyle.HeaderTemplate>
+                                    <DataTemplate>
+                                        <TextBlock Text="{Binding Name}"
+                                                   FontWeight="SemiBold"
+                                                   Foreground="{DynamicResource GroupHeaderBrush}"
+                                                   Padding="4,6,0,2"/>
+                                    </DataTemplate>
+                                </GroupStyle.HeaderTemplate>
+                            </GroupStyle>
+                        </DataGrid.GroupStyle>
+                        <DataGrid.Columns>
+                            <DataGridTemplateColumn Header="{x:Static res:Strings.ColumnProcess}" Width="200" IsReadOnly="True" SortMemberPath="ProcessName">
+                                <DataGridTemplateColumn.CellTemplate>
+                                    <DataTemplate>
+                                        <TextBlock Text="{Binding ProcessName}" VerticalAlignment="Center" FlowDirection="LeftToRight">
+                                            <TextBlock.ContextMenu>
+                                                <ContextMenu>
+                                                    <MenuItem Header="{x:Static res:Strings.MenuCopyPath}" Click="CopyPath_Click"/>
+                                                    <MenuItem Header="{x:Static res:Strings.MenuOpenContainingFolder}" Click="OpenContainingFolder_Click"/>
+                                                    <Separator/>
+                                                    <MenuItem Header="{x:Static res:Strings.MenuWhatIsProcess}" Click="WhatIsThis_Click"/>
+                                                </ContextMenu>
+                                            </TextBlock.ContextMenu>
+                                        </TextBlock>
+                                    </DataTemplate>
+                                </DataGridTemplateColumn.CellTemplate>
+                            </DataGridTemplateColumn>
+                            <DataGridTemplateColumn Header="{x:Static res:Strings.ColumnFullPath}" Width="400" IsReadOnly="True" SortMemberPath="ProcessPath">
+                                <DataGridTemplateColumn.CellTemplate>
+                                    <DataTemplate>
+                                        <TextBlock Text="{Binding ProcessPath}" VerticalAlignment="Center" FlowDirection="LeftToRight">
+                                            <TextBlock.ContextMenu>
+                                                <ContextMenu>
+                                                    <MenuItem Header="{x:Static res:Strings.MenuCopyPath}" Click="CopyPath_Click"/>
+                                                    <MenuItem Header="{x:Static res:Strings.MenuOpenContainingFolder}" Click="OpenContainingFolder_Click"/>
+                                                    <Separator/>
+                                                    <MenuItem Header="{x:Static res:Strings.MenuWhatIsProcess}" Click="WhatIsThis_Click"/>
+                                                </ContextMenu>
+                                            </TextBlock.ContextMenu>
+                                        </TextBlock>
+                                    </DataTemplate>
+                                </DataGridTemplateColumn.CellTemplate>
+                            </DataGridTemplateColumn>
+                            <DataGridTemplateColumn Header="{x:Static res:Strings.ColumnAction}" Width="100" SortMemberPath="Action">
+                                <DataGridTemplateColumn.CellTemplate>
+                                    <DataTemplate>
+                                        <Grid>
+                                            <Grid.ColumnDefinitions>
+                                                <ColumnDefinition Width="4"/>
+                                                <ColumnDefinition Width="*"/>
+                                            </Grid.ColumnDefinitions>
+                                            <Rectangle Grid.Column="0">
+                                                <Rectangle.Style>
+                                                    <Style TargetType="Rectangle">
+                                                        <Style.Triggers>
+                                                            <DataTrigger Binding="{Binding Action}" Value="{x:Static models:RuleAction.Allow}">
+                                                                <Setter Property="Fill" Value="{DynamicResource AllowBrush}"/>
+                                                            </DataTrigger>
+                                                            <DataTrigger Binding="{Binding Action}" Value="{x:Static models:RuleAction.Block}">
+                                                                <Setter Property="Fill" Value="{DynamicResource BlockBrush}"/>
+                                                            </DataTrigger>
+                                                            <DataTrigger Binding="{Binding Action}" Value="{x:Null}">
+                                                                <Setter Property="Fill" Value="{DynamicResource PendingBrush}"/>
+                                                            </DataTrigger>
+                                                        </Style.Triggers>
+                                                    </Style>
+                                                </Rectangle.Style>
+                                            </Rectangle>
+                                            <Grid Grid.Column="1">
+                                                <ComboBox SelectedItem="{Binding Action, UpdateSourceTrigger=PropertyChanged}"
+                                                          ItemsSource="{Binding DataContext.ActionOptions, RelativeSource={RelativeSource AncestorType=Window}}"
+                                                          SelectionChanged="ActionCombo_SelectionChanged"
+                                                          AutomationProperties.Name="{Binding ProcessName}"
+                                                          HorizontalContentAlignment="Center"
+                                                          Background="{DynamicResource InputBackgroundBrush}"
+                                                          Foreground="{DynamicResource InputForegroundBrush}">
+                                                    <ComboBox.Style>
+                                                        <Style TargetType="ComboBox" BasedOn="{StaticResource {x:Type ComboBox}}">
+                                                            <Style.Triggers>
+                                                                <DataTrigger Binding="{Binding IsPendingResolution}" Value="True">
+                                                                    <Setter Property="IsEnabled" Value="False"/>
+                                                                </DataTrigger>
+                                                            </Style.Triggers>
+                                                        </Style>
+                                                    </ComboBox.Style>
+                                                </ComboBox>
+                                                <TextBlock Text="{x:Static res:Strings.PlaceholderSelect}" IsHitTestVisible="False"
+                                                           VerticalAlignment="Center" HorizontalAlignment="Center" Foreground="{DynamicResource SectionLabelBrush}">
+                                                    <TextBlock.Style>
+                                                        <Style TargetType="TextBlock">
+                                                            <Setter Property="Visibility" Value="Collapsed"/>
+                                                            <Style.Triggers>
+                                                                <DataTrigger Binding="{Binding Action}" Value="{x:Null}">
+                                                                    <Setter Property="Visibility" Value="Visible"/>
+                                                                </DataTrigger>
+                                                            </Style.Triggers>
+                                                        </Style>
+                                                    </TextBlock.Style>
+                                                </TextBlock>
+                                            </Grid>
+                                        </Grid>
+                                    </DataTemplate>
+                                </DataGridTemplateColumn.CellTemplate>
+                            </DataGridTemplateColumn>
+                            <DataGridTemplateColumn Header="" Width="100">
+                                <DataGridTemplateColumn.CellTemplate>
+                                    <DataTemplate>
+                                        <Button Content="{x:Static res:Strings.ButtonDelete}"
+                                                Command="{Binding DataContext.DeleteRuleCommand, RelativeSource={RelativeSource AncestorType=Window}}"
+                                                CommandParameter="{Binding}"
+                                                Background="{DynamicResource InputBackgroundBrush}"
+                                                Foreground="{DynamicResource InputForegroundBrush}">
+                                            <Button.Style>
+                                                <Style TargetType="Button">
+                                                    <Style.Triggers>
+                                                        <DataTrigger Binding="{Binding IsAttempt}" Value="True">
+                                                            <Setter Property="Visibility" Value="Collapsed"/>
+                                                        </DataTrigger>
+                                                    </Style.Triggers>
+                                                </Style>
+                                            </Button.Style>
+                                        </Button>
+                                    </DataTemplate>
+                                </DataGridTemplateColumn.CellTemplate>
+                            </DataGridTemplateColumn>
+                        </DataGrid.Columns>
+                    </DataGrid>
+
+            <!-- Settings content -->
+            <ScrollViewer Visibility="{Binding IsSettingsOpen, Converter={StaticResource BoolToVis}}"
+                          VerticalScrollBarVisibility="Auto">
+                <StackPanel Margin="16,12">
+
+                    <!-- APPEARANCE section -->
+                    <TextBlock Text="{x:Static res:Strings.SettingsSectionAppearance}"
+                               FontSize="10" FontWeight="SemiBold" Foreground="{DynamicResource SectionLabelBrush}"
+                               Margin="0,0,0,6"/>
+                    <StackPanel Orientation="Horizontal" Margin="0,0,0,3">
+                        <RadioButton Content="{x:Static res:Strings.SettingsThemeLight}" Margin="0,0,16,0"
+                                     IsChecked="{Binding Settings.Theme, Converter={StaticResource EnumToBool}, ConverterParameter={x:Static vm:AppTheme.Light}}"/>
+                        <RadioButton Content="{x:Static res:Strings.SettingsThemeDark}"
+                                     IsChecked="{Binding Settings.Theme, Converter={StaticResource EnumToBool}, ConverterParameter={x:Static vm:AppTheme.Dark}}"/>
+                    </StackPanel>
+
+                    <!-- LOGGING section -->
+                    <Rectangle Height="1" Fill="{DynamicResource ToolbarBorderBrush}" Margin="0,8,0,10"/>
+                    <TextBlock Text="{x:Static res:Strings.SettingsSectionLogging}"
+                               FontSize="10" FontWeight="SemiBold" Foreground="{DynamicResource SectionLabelBrush}"
+                               Margin="0,0,0,6"/>
+                    <StackPanel Orientation="Horizontal" Margin="0,0,0,3">
+                        <TextBlock Text="{x:Static res:Strings.SettingsLabelLogLevel}"
+                                   VerticalAlignment="Center" Foreground="{DynamicResource FieldLabelBrush}" Margin="0,0,8,0"/>
+                        <ComboBox ItemsSource="{Binding Settings.LogLevelOptions}"
+                                  SelectedItem="{Binding Settings.LogLevel}"
+                                  Width="120"/>
+                    </StackPanel>
+                    <TextBlock Text="{x:Static res:Strings.SettingsHelpLogLevel}"
+                               FontSize="10" Foreground="{DynamicResource HelpTextBrush}" TextWrapping="Wrap"/>
+
+                    <!-- BLOCKING section -->
+                    <Rectangle Height="1" Fill="{DynamicResource ToolbarBorderBrush}" Margin="0,8,0,10"/>
+                    <TextBlock Text="{x:Static res:Strings.SettingsSectionBlocking}"
+                               FontSize="10" FontWeight="SemiBold" Foreground="{DynamicResource SectionLabelBrush}"
+                               Margin="0,0,0,6"/>
+                    <TextBlock Text="{x:Static res:Strings.SettingsBlockingIntro}"
+                               FontSize="10" Foreground="{DynamicResource HelpTextBrush}" TextWrapping="Wrap"
+                               Margin="0,0,0,8"/>
+                    <StackPanel Orientation="Horizontal" Margin="0,0,0,3">
+                        <TextBlock Text="{x:Static res:Strings.SettingsLabelBlockMode}"
+                                   VerticalAlignment="Center" Foreground="{DynamicResource FieldLabelBrush}" Margin="0,0,8,0"/>
+                        <ComboBox ItemsSource="{Binding Settings.BlockModeOptions}"
+                                  SelectedItem="{Binding Settings.BlockMode}"
+                                  Width="120"/>
+                    </StackPanel>
+                    <TextBlock Text="{x:Static res:Strings.SettingsHelpBlockMode}"
+                               FontSize="10" Foreground="{DynamicResource HelpTextBrush}" TextWrapping="Wrap"/>
+                    <StackPanel Orientation="Horizontal" Margin="0,10,0,3">
+                        <TextBlock Text="{x:Static res:Strings.SettingsLabelBlockIcmp}"
+                                   VerticalAlignment="Center" Foreground="{DynamicResource FieldLabelBrush}" Margin="0,0,8,0"/>
+                        <CheckBox IsChecked="{Binding Settings.BlockIcmpOutbound}" VerticalAlignment="Center"/>
+                    </StackPanel>
+                    <TextBlock Text="{x:Static res:Strings.SettingsHelpBlockIcmp}"
+                               FontSize="10" Foreground="{DynamicResource HelpTextBrush}" TextWrapping="Wrap" Margin="0,0,0,3"/>
+                    <StackPanel Orientation="Horizontal" Margin="0,10,0,3">
+                        <TextBlock Text="{x:Static res:Strings.SettingsLabelBlockLoopback}"
+                                   VerticalAlignment="Center" Foreground="{DynamicResource FieldLabelBrush}" Margin="0,0,8,0"/>
+                        <CheckBox IsChecked="{Binding Settings.BlockLoopbackTraffic}" VerticalAlignment="Center"/>
+                    </StackPanel>
+                    <TextBlock Text="{x:Static res:Strings.SettingsHelpBlockLoopback}"
+                               FontSize="10" Foreground="{DynamicResource HelpTextBrush}" TextWrapping="Wrap" Margin="0,0,0,3"/>
+
+                    <!-- VPN COMPATIBILITY section -->
+                    <Rectangle Height="1" Fill="{DynamicResource ToolbarBorderBrush}" Margin="0,8,0,10"/>
+                    <TextBlock Text="{x:Static res:Strings.SettingsSectionVpn}"
+                               FontSize="10" FontWeight="SemiBold" Foreground="{DynamicResource SectionLabelBrush}"
+                               Margin="0,0,0,6"/>
+                    <TextBlock Text="{x:Static res:Strings.SettingsDescVpn}"
+                               FontSize="11" Foreground="{DynamicResource DescriptionTextBrush}" TextWrapping="Wrap" Margin="0,0,0,8"/>
+
+                    <RadioButton Content="{x:Static res:Strings.VpnPresetNone}" Margin="0,0,0,4"
+                                 IsChecked="{Binding Settings.VpnPreset, Converter={StaticResource EnumToBool}, ConverterParameter={x:Static vm:VpnPreset.None}}"/>
+
+                    <StackPanel Margin="0,0,0,6">
+                        <RadioButton Content="{x:Static res:Strings.VpnPresetIKEv2}"
+                                     IsChecked="{Binding Settings.VpnPreset, Converter={StaticResource EnumToBool}, ConverterParameter={x:Static vm:VpnPreset.IKEv2}}"/>
+                        <TextBlock Text="{x:Static res:Strings.VpnProvidersIKEv2}"
+                                   FontSize="10" Foreground="{DynamicResource HelpTextBrush}" Style="{StaticResource HelpIndent18}"/>
+                    </StackPanel>
+
+                    <StackPanel Margin="0,0,0,6">
+                        <RadioButton Content="{x:Static res:Strings.VpnPresetWireGuard}"
+                                     IsChecked="{Binding Settings.VpnPreset, Converter={StaticResource EnumToBool}, ConverterParameter={x:Static vm:VpnPreset.WireGuard}}"/>
+                        <TextBlock Text="{x:Static res:Strings.VpnProvidersWireGuard}"
+                                   FontSize="10" Foreground="{DynamicResource HelpTextBrush}" Style="{StaticResource HelpIndent18}"/>
+                    </StackPanel>
+
+                    <StackPanel Margin="0,0,0,6">
+                        <RadioButton Content="{x:Static res:Strings.VpnPresetOpenVPN}"
+                                     IsChecked="{Binding Settings.VpnPreset, Converter={StaticResource EnumToBool}, ConverterParameter={x:Static vm:VpnPreset.OpenVPN}}"/>
+                        <TextBlock Text="{x:Static res:Strings.VpnProvidersOpenVPN}"
+                                   FontSize="10" Foreground="{DynamicResource HelpTextBrush}" Style="{StaticResource HelpIndent18}"/>
+                    </StackPanel>
+
+                    <StackPanel Orientation="Horizontal" Margin="0,0,0,4">
+                        <RadioButton Content="{x:Static res:Strings.VpnPresetCustom}"
+                                     IsChecked="{Binding Settings.VpnPreset, Converter={StaticResource EnumToBool}, ConverterParameter={x:Static vm:VpnPreset.Custom}}"/>
+                        <TextBox Text="{Binding Settings.CustomPorts, UpdateSourceTrigger=LostFocus}"
+                                 IsEnabled="{Binding Settings.IsCustomVpn}"
+                                 Width="130" Margin="8,0,0,0" VerticalAlignment="Center"
+                                 ToolTip="{x:Static res:Strings.VpnCustomPortsTooltip}"/>
+                    </StackPanel>
+
+                    <TextBlock Text="{x:Static res:Strings.SettingsHelpVpnRestart}"
+                               FontSize="10" Foreground="{DynamicResource HelpTextBrush}" Style="{StaticResource HelpIndent18}" TextWrapping="Wrap"/>
+
+                </StackPanel>
+            </ScrollViewer>
+        </Grid>
+
+    </DockPanel>
+    </Border>
+</Window>

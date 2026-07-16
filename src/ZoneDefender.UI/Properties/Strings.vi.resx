@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms</value></resheader>
+
+  <!-- Window titles -->
+  <data name="TitleRulesManager" xml:space="preserve"><value>ZoneDefender — Trình quản lý quy tắc</value></data>
+  <data name="TitleSettings" xml:space="preserve"><value>ZoneDefender — Cài đặt</value></data>
+  <data name="TitleAddRule" xml:space="preserve"><value>Thêm quy tắc</value></data>
+  <data name="TitleNewConnection" xml:space="preserve"><value>ZoneDefender — Kết nối mới</value></data>
+  <data name="TitleFileNotFound" xml:space="preserve"><value>Không tìm thấy tệp</value></data>
+
+  <!-- Custom title bar tooltips -->
+  <data name="TitleBarMinimize" xml:space="preserve"><value>Thu nhỏ</value></data>
+  <data name="TitleBarMaximize" xml:space="preserve"><value>Phóng to</value></data>
+  <data name="TitleBarRestore" xml:space="preserve"><value>Khôi phục</value></data>
+  <data name="TitleBarClose" xml:space="preserve"><value>Đóng</value></data>
+
+  <!-- Toolbar buttons -->
+  <data name="ButtonAddRule" xml:space="preserve"><value>Thêm quy tắc</value></data>
+  <data name="ButtonExport" xml:space="preserve"><value>Xuất</value></data>
+  <data name="ButtonImport" xml:space="preserve"><value>Nhập</value></data>
+  <data name="ButtonBack" xml:space="preserve"><value>Quay lại</value></data>
+  <data name="ToolTipSettings" xml:space="preserve"><value>Cài đặt</value></data>
+
+  <!-- DataGrid columns -->
+  <data name="ColumnProcess" xml:space="preserve"><value>Tiến trình</value></data>
+  <data name="ColumnFullPath" xml:space="preserve"><value>Đường dẫn đầy đủ</value></data>
+  <data name="ColumnAction" xml:space="preserve"><value>Hành động</value></data>
+
+  <!-- Common action buttons -->
+  <data name="ButtonAllow" xml:space="preserve"><value>Cho phép</value></data>
+  <data name="ButtonBlock" xml:space="preserve"><value>Chặn</value></data>
+  <data name="ButtonDelete" xml:space="preserve"><value>Xóa</value></data>
+  <data name="ButtonCancel" xml:space="preserve"><value>Hủy</value></data>
+  <data name="ButtonAdd" xml:space="preserve"><value>Thêm</value></data>
+  <data name="PlaceholderSelect" xml:space="preserve"><value>Chọn...</value></data>
+
+  <!-- Context menu -->
+  <data name="MenuCopyPath" xml:space="preserve"><value>Sao chép đường dẫn</value></data>
+  <data name="MenuOpenContainingFolder" xml:space="preserve"><value>Mở thư mục chứa</value></data>
+  <data name="MenuWhatIsProcess" xml:space="preserve"><value>Tiến trình này là gì?</value></data>
+
+  <!-- Tray icon -->
+  <data name="TrayTooltip" xml:space="preserve"><value>ZoneDefender</value></data>
+  <data name="MenuOpenRulesManager" xml:space="preserve"><value>Mở trình quản lý quy tắc</value></data>
+  <data name="MenuExit" xml:space="preserve"><value>Thoát</value></data>
+
+  <!-- Connection popup -->
+  <data name="LinkWhatIsThis" xml:space="preserve"><value>Đây là gì?</value></data>
+  <data name="CheckboxRemember" xml:space="preserve"><value>Ghi nhớ cài đặt này</value></data>
+  <!-- {0}=address, {1}=port, {2}=protocol -->
+  <data name="PopupConnectionText" xml:space="preserve"><value>Đang cố kết nối tới {0}:{1} ({2})</value></data>
+
+  <!-- Add Rule dialog -->
+  <data name="LabelAction" xml:space="preserve"><value>Hành động:</value></data>
+
+  <!-- Settings sections -->
+  <data name="SettingsSectionAppearance" xml:space="preserve"><value>GIAO DIỆN</value></data>
+  <data name="SettingsSectionLogging" xml:space="preserve"><value>GHI NHẬT KÝ</value></data>
+  <data name="SettingsSectionBlocking" xml:space="preserve"><value>CHẶN</value></data>
+  <data name="SettingsSectionVpn" xml:space="preserve"><value>TƯƠNG THÍCH VPN</value></data>
+
+  <!-- Settings labels and help text -->
+  <data name="SettingsThemeLight" xml:space="preserve"><value>Sáng</value></data>
+  <data name="SettingsThemeDark" xml:space="preserve"><value>Tối</value></data>
+  <data name="SettingsLabelLogLevel" xml:space="preserve"><value>Mức nhật ký</value></data>
+  <data name="SettingsHelpLogLevel" xml:space="preserve"><value>Có hiệu lực ngay lập tức cho nhật ký dịch vụ và giao diện.</value></data>
+  <data name="SettingsLabelBlockMode" xml:space="preserve"><value>Chế độ chặn</value></data>
+  <data name="SettingsHelpBlockMode" xml:space="preserve"><value>Từ chối gửi TCP RST ngay lập tức. Bỏ qua loại bỏ gói tin âm thầm (hết thời gian 20 giây).</value></data>
+  <data name="SettingsBlockingIntro" xml:space="preserve"><value>Mỗi cài đặt chỉ áp dụng cho các tiến trình bị chặn.</value></data>
+  <data name="SettingsLabelBlockIcmp" xml:space="preserve"><value>Chặn ICMP đi ra</value></data>
+  <data name="SettingsHelpBlockIcmp" xml:space="preserve"><value>Chặn ping, tracert và các công cụ ICMP khác. Không ảnh hưởng đến lưu lượng TCP hoặc UDP.</value></data>
+  <data name="SettingsLabelBlockLoopback" xml:space="preserve"><value>Chặn lưu lượng loopback</value></data>
+  <data name="SettingsHelpBlockLoopback" xml:space="preserve"><value>Bắt lưu lượng loopback (127.x.x.x / ::1) và áp dụng quy tắc tiến trình. Ngăn chặn bỏ qua qua proxy cục bộ. Có thể ảnh hưởng đến các ứng dụng giao tiếp qua localhost.</value></data>
+  <data name="SettingsDescVpn" xml:space="preserve"><value>Loại trừ một giao thức VPN để ZoneDefender không can thiệp vào lưu lượng đường hầm của nó.</value></data>
+  <data name="SettingsHelpVpnRestart" xml:space="preserve"><value>Thay đổi cấu hình VPN sẽ khởi động lại quá trình bắt gói tin — kết nối bị chặn dưới 1 giây.</value></data>
+
+  <!-- VPN presets — protocol names and port numbers stay in English -->
+  <data name="VpnPresetNone" xml:space="preserve"><value>Không có</value></data>
+  <data name="VpnPresetIKEv2" xml:space="preserve"><value>IKEv2 / IPSec  —  UDP 500, 4500</value></data>
+  <data name="VpnProvidersIKEv2" xml:space="preserve"><value>ProtonVPN, ExpressVPN, NordVPN, VPN tích hợp sẵn của Windows</value></data>
+  <data name="VpnPresetWireGuard" xml:space="preserve"><value>WireGuard  —  UDP 51820</value></data>
+  <data name="VpnProvidersWireGuard" xml:space="preserve"><value>ProtonVPN, Mullvad, Mozilla VPN (Firefox VPN)</value></data>
+  <data name="VpnPresetOpenVPN" xml:space="preserve"><value>OpenVPN  —  UDP 1194</value></data>
+  <data name="VpnProvidersOpenVPN" xml:space="preserve"><value>ExpressVPN, NordVPN, Private Internet Access và các nhà cung cấp khác</value></data>
+  <data name="VpnPresetCustom" xml:space="preserve"><value>Cổng tùy chỉnh:</value></data>
+  <data name="VpnCustomPortsTooltip" xml:space="preserve"><value>Số cổng UDP phân cách bằng dấu phẩy, vd. 443,8080</value></data>
+
+  <!-- Rule categories -->
+  <data name="CategoryUnanswered" xml:space="preserve"><value>Chưa trả lời</value></data>
+  <data name="CategorySystem" xml:space="preserve"><value>Hệ thống</value></data>
+  <data name="CategoryApplications" xml:space="preserve"><value>Ứng dụng</value></data>
+
+  <!-- Status -->
+  <data name="StatusConnecting" xml:space="preserve"><value>Đang kết nối...</value></data>
+
+  <!-- File-not-found dialogs -->
+  <data name="MsgFileNotFoundBody" xml:space="preserve"><value>Không tìm thấy tệp tiến trình.</value></data>
+  <!-- {0}=process path -->
+  <data name="MsgFileNotFoundDeleteBody" xml:space="preserve"><value>Không tìm thấy "{0}".
+
+Bạn có muốn xóa mục này không?</value></data>
+
+  <!-- File dialog filters and defaults -->
+  <data name="DialogSelectProcess" xml:space="preserve"><value>Chọn tiến trình để thêm quy tắc</value></data>
+  <data name="FilterExecutables" xml:space="preserve"><value>Tệp thực thi (*.exe)|*.exe</value></data>
+  <data name="FilterJson" xml:space="preserve"><value>Tệp JSON (*.json)|*.json</value></data>
+  <data name="DefaultExportFilename" xml:space="preserve"><value>zonedefender-rules.json</value></data>
+
+  <!-- VPN detected dialog -->
+  <data name="TitleVpnDetected" xml:space="preserve"><value>ZoneDefender — Đã phát hiện VPN</value></data>
+  <!-- {0}=VPN display name, {1}=protocol note e.g. "WireGuard — UDP 51820" -->
+  <data name="VpnDetectedBody" xml:space="preserve"><value>{0} đã được phát hiện trên hệ thống này.
+
+Bạn có muốn ZoneDefender cho phép lưu lượng đường hầm {0} ({1}) để tránh xung đột với VPN của bạn không?</value></data>
+  <data name="VpnDetectedSettingsNote" xml:space="preserve"><value>Bạn có thể thay đổi cài đặt này bất kỳ lúc nào trong màn hình Cài đặt.</value></data>
+  <data name="ButtonNoThanks" xml:space="preserve"><value>Không, cảm ơn</value></data>
+  <data name="ButtonAllowTraffic" xml:space="preserve"><value>Cho phép lưu lượng</value></data>
+
+  <!-- Search query construction (prefix + process name + suffix) -->
+  <data name="SearchQueryPrefix" xml:space="preserve"><value></value></data>
+  <data name="SearchQuerySuffix" xml:space="preserve"><value> là gì</value></data>
+</root>

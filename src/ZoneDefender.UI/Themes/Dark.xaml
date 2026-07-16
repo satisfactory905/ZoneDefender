@@ -1,0 +1,23 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <SolidColorBrush x:Key="ToolbarBackgroundBrush"      Color="#2D2D2D"/>
+    <SolidColorBrush x:Key="ToolbarBorderBrush"          Color="#3F3F3F"/>
+    <SolidColorBrush x:Key="TitleBarBackgroundBrush"     Color="#1E1E1E"/>
+    <SolidColorBrush x:Key="TitleBarForegroundBrush"     Color="#CCCCCC"/>
+    <SolidColorBrush x:Key="TitleBarButtonHoverBrush"    Color="#3E3E42"/>
+    <SolidColorBrush x:Key="TitleBarButtonPressedBrush"  Color="#505056"/>
+    <SolidColorBrush x:Key="DataGridRowBackgroundBrush"  Color="#252526"/>
+    <Color x:Key="InputBackgroundColor">#3C3C3C</Color>
+    <SolidColorBrush x:Key="InputBackgroundBrush"        Color="#3C3C3C"/>
+    <SolidColorBrush x:Key="InputForegroundBrush"        Color="#E0E0E0"/>
+    <SolidColorBrush x:Key="SectionLabelBrush"           Color="#888888"/>
+    <SolidColorBrush x:Key="FieldLabelBrush"      Color="#CCCCCC"/>
+    <SolidColorBrush x:Key="HelpTextBrush"        Color="#777777"/>
+    <SolidColorBrush x:Key="DescriptionTextBrush" Color="#BBBBBB"/>
+    <SolidColorBrush x:Key="GroupHeaderBrush"     Color="#888888"/>
+    <SolidColorBrush x:Key="AllowBrush"           Color="#44AA44"/>
+    <SolidColorBrush x:Key="BlockBrush"           Color="#CC4444"/>
+    <SolidColorBrush x:Key="PendingBrush"         Color="#DDAA00"/>
+    <SolidColorBrush x:Key="BlockButtonBrush"     Color="#3D1212"/>
+    <SolidColorBrush x:Key="AllowButtonBrush"     Color="#123D12"/>
+</ResourceDictionary>

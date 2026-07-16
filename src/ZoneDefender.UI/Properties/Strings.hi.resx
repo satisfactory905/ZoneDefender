@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms</value></resheader>
+
+  <!-- Window titles -->
+  <data name="TitleRulesManager" xml:space="preserve"><value>ZoneDefender — नियम प्रबंधक</value></data>
+  <data name="TitleSettings" xml:space="preserve"><value>ZoneDefender — सेटिंग्स</value></data>
+  <data name="TitleAddRule" xml:space="preserve"><value>नियम जोड़ें</value></data>
+  <data name="TitleNewConnection" xml:space="preserve"><value>ZoneDefender — नया कनेक्शन</value></data>
+  <data name="TitleFileNotFound" xml:space="preserve"><value>फ़ाइल नहीं मिली</value></data>
+
+  <!-- Custom title bar tooltips -->
+  <data name="TitleBarMinimize" xml:space="preserve"><value>छोटा करें</value></data>
+  <data name="TitleBarMaximize" xml:space="preserve"><value>बड़ा करें</value></data>
+  <data name="TitleBarRestore" xml:space="preserve"><value>पुनर्स्थापित करें</value></data>
+  <data name="TitleBarClose" xml:space="preserve"><value>बंद करें</value></data>
+
+  <!-- Toolbar buttons -->
+  <data name="ButtonAddRule" xml:space="preserve"><value>नियम जोड़ें</value></data>
+  <data name="ButtonExport" xml:space="preserve"><value>निर्यात करें</value></data>
+  <data name="ButtonImport" xml:space="preserve"><value>आयात करें</value></data>
+  <data name="ButtonBack" xml:space="preserve"><value>वापस</value></data>
+  <data name="ToolTipSettings" xml:space="preserve"><value>सेटिंग्स</value></data>
+
+  <!-- DataGrid columns -->
+  <data name="ColumnProcess" xml:space="preserve"><value>प्रक्रिया</value></data>
+  <data name="ColumnFullPath" xml:space="preserve"><value>पूरा पथ</value></data>
+  <data name="ColumnAction" xml:space="preserve"><value>क्रिया</value></data>
+
+  <!-- Common action buttons -->
+  <data name="ButtonAllow" xml:space="preserve"><value>अनुमति दें</value></data>
+  <data name="ButtonBlock" xml:space="preserve"><value>ब्लॉक करें</value></data>
+  <data name="ButtonDelete" xml:space="preserve"><value>हटाएँ</value></data>
+  <data name="ButtonCancel" xml:space="preserve"><value>रद्द करें</value></data>
+  <data name="ButtonAdd" xml:space="preserve"><value>जोड़ें</value></data>
+  <data name="PlaceholderSelect" xml:space="preserve"><value>चुनें...</value></data>
+
+  <!-- Context menu -->
+  <data name="MenuCopyPath" xml:space="preserve"><value>पथ कॉपी करें</value></data>
+  <data name="MenuOpenContainingFolder" xml:space="preserve"><value>युक्त फ़ोल्डर खोलें</value></data>
+  <data name="MenuWhatIsProcess" xml:space="preserve"><value>यह प्रक्रिया क्या है?</value></data>
+
+  <!-- Tray icon -->
+  <data name="TrayTooltip" xml:space="preserve"><value>ZoneDefender</value></data>
+  <data name="MenuOpenRulesManager" xml:space="preserve"><value>नियम प्रबंधक खोलें</value></data>
+  <data name="MenuExit" xml:space="preserve"><value>बाहर निकलें</value></data>
+
+  <!-- Connection popup -->
+  <data name="LinkWhatIsThis" xml:space="preserve"><value>यह क्या है?</value></data>
+  <data name="CheckboxRemember" xml:space="preserve"><value>यह सेटिंग याद रखें</value></data>
+  <!-- {0}=address, {1}=port, {2}=protocol -->
+  <data name="PopupConnectionText" xml:space="preserve"><value>{0}:{1} ({2}) से कनेक्ट करने का प्रयास हो रहा है</value></data>
+
+  <!-- Add Rule dialog -->
+  <data name="LabelAction" xml:space="preserve"><value>क्रिया:</value></data>
+
+  <!-- Settings sections -->
+  <data name="SettingsSectionAppearance" xml:space="preserve"><value>दिखावट</value></data>
+  <data name="SettingsSectionLogging" xml:space="preserve"><value>लॉगिंग</value></data>
+  <data name="SettingsSectionBlocking" xml:space="preserve"><value>ब्लॉकिंग</value></data>
+  <data name="SettingsSectionVpn" xml:space="preserve"><value>VPN संगतता</value></data>
+
+  <!-- Settings labels and help text -->
+  <data name="SettingsThemeLight" xml:space="preserve"><value>हल्का</value></data>
+  <data name="SettingsThemeDark" xml:space="preserve"><value>गहरा</value></data>
+  <data name="SettingsLabelLogLevel" xml:space="preserve"><value>लॉग स्तर</value></data>
+  <data name="SettingsHelpLogLevel" xml:space="preserve"><value>सेवा और UI लॉग पर तुरंत प्रभावी होता है।</value></data>
+  <data name="SettingsLabelBlockMode" xml:space="preserve"><value>ब्लॉक मोड</value></data>
+  <data name="SettingsHelpBlockMode" xml:space="preserve"><value>अस्वीकार तुरंत TCP RST भेजता है। छोड़ें पैकेट को चुपचाप हटाता है (20 सेकंड टाइमआउट)।</value></data>
+  <data name="SettingsBlockingIntro" xml:space="preserve"><value>प्रत्येक सेटिंग केवल अवरुद्ध प्रक्रियाओं पर लागू होती है।</value></data>
+  <data name="SettingsLabelBlockIcmp" xml:space="preserve"><value>आउटबाउंड ICMP ब्लॉक करें</value></data>
+  <data name="SettingsHelpBlockIcmp" xml:space="preserve"><value>ping, tracert और अन्य ICMP टूल ब्लॉक करता है। TCP या UDP ट्रैफ़िक पर कोई असर नहीं।</value></data>
+  <data name="SettingsLabelBlockLoopback" xml:space="preserve"><value>लूपबैक ट्रैफ़िक ब्लॉक करें</value></data>
+  <data name="SettingsHelpBlockLoopback" xml:space="preserve"><value>लूपबैक ट्रैफ़िक (127.x.x.x / ::1) को कैप्चर करता है और प्रक्रिया नियम लागू करता है। स्थानीय प्रॉक्सी के माध्यम से बाईपास को रोकता है। localhost के माध्यम से संचार करने वाले ऐप्स को प्रभावित कर सकता है।</value></data>
+  <data name="SettingsDescVpn" xml:space="preserve"><value>एक VPN प्रोटोकॉल को बाहर रखें ताकि ZoneDefender उसके टनल ट्रैफ़िक में हस्तक्षेप न करे।</value></data>
+  <data name="SettingsHelpVpnRestart" xml:space="preserve"><value>VPN प्रीसेट बदलने से पैकेट कैप्चर पुनः आरंभ होता है — कनेक्शन 1 सेकंड से कम के लिए ब्लॉक होता है।</value></data>
+
+  <!-- VPN presets — protocol names and port numbers stay in English -->
+  <data name="VpnPresetNone" xml:space="preserve"><value>कोई नहीं</value></data>
+  <data name="VpnPresetIKEv2" xml:space="preserve"><value>IKEv2 / IPSec  —  UDP 500, 4500</value></data>
+  <data name="VpnProvidersIKEv2" xml:space="preserve"><value>ProtonVPN, ExpressVPN, NordVPN, Windows अंतर्निहित VPN</value></data>
+  <data name="VpnPresetWireGuard" xml:space="preserve"><value>WireGuard  —  UDP 51820</value></data>
+  <data name="VpnProvidersWireGuard" xml:space="preserve"><value>ProtonVPN, Mullvad, Mozilla VPN (Firefox VPN)</value></data>
+  <data name="VpnPresetOpenVPN" xml:space="preserve"><value>OpenVPN  —  UDP 1194</value></data>
+  <data name="VpnProvidersOpenVPN" xml:space="preserve"><value>ExpressVPN, NordVPN, Private Internet Access और अन्य</value></data>
+  <data name="VpnPresetCustom" xml:space="preserve"><value>कस्टम पोर्ट:</value></data>
+  <data name="VpnCustomPortsTooltip" xml:space="preserve"><value>अल्पविराम से अलग UDP पोर्ट नंबर, जैसे: 443,8080</value></data>
+
+  <!-- Rule categories -->
+  <data name="CategoryUnanswered" xml:space="preserve"><value>अनुत्तरित</value></data>
+  <data name="CategorySystem" xml:space="preserve"><value>सिस्टम</value></data>
+  <data name="CategoryApplications" xml:space="preserve"><value>अनुप्रयोग</value></data>
+
+  <!-- Status -->
+  <data name="StatusConnecting" xml:space="preserve"><value>कनेक्ट हो रहा है...</value></data>
+
+  <!-- File-not-found dialogs -->
+  <data name="MsgFileNotFoundBody" xml:space="preserve"><value>प्रक्रिया फ़ाइल नहीं मिली।</value></data>
+  <!-- {0}=process path -->
+  <data name="MsgFileNotFoundDeleteBody" xml:space="preserve"><value>"{0}" नहीं मिली।
+
+क्या आप इस प्रविष्टि को हटाना चाहते हैं?</value></data>
+
+  <!-- File dialog filters and defaults -->
+  <data name="DialogSelectProcess" xml:space="preserve"><value>नियम जोड़ने के लिए प्रक्रिया चुनें</value></data>
+  <data name="FilterExecutables" xml:space="preserve"><value>निष्पादन योग्य फ़ाइलें (*.exe)|*.exe</value></data>
+  <data name="FilterJson" xml:space="preserve"><value>JSON फ़ाइलें (*.json)|*.json</value></data>
+  <data name="DefaultExportFilename" xml:space="preserve"><value>zonedefender-rules.json</value></data>
+
+  <!-- VPN detected dialog -->
+  <data name="TitleVpnDetected" xml:space="preserve"><value>ZoneDefender — VPN का पता चला</value></data>
+  <!-- {0}=VPN display name, {1}=protocol note e.g. "WireGuard — UDP 51820" -->
+  <data name="VpnDetectedBody" xml:space="preserve"><value>इस सिस्टम पर {0} का पता चला है।
+
+क्या आप चाहते हैं कि ZoneDefender आपके VPN में व्यवधान से बचने के लिए {0} टनल ट्रैफ़िक ({1}) को अनुमति दे?</value></data>
+  <data name="VpnDetectedSettingsNote" xml:space="preserve"><value>आप इस सेटिंग को कभी भी Settings स्क्रीन में बदल सकते हैं।</value></data>
+  <data name="ButtonNoThanks" xml:space="preserve"><value>नहीं, धन्यवाद</value></data>
+  <data name="ButtonAllowTraffic" xml:space="preserve"><value>ट्रैफ़िक की अनुमति दें</value></data>
+
+  <!-- Search query construction (prefix + process name + suffix) -->
+  <data name="SearchQueryPrefix" xml:space="preserve"><value></value></data>
+  <data name="SearchQuerySuffix" xml:space="preserve"><value> क्या है</value></data>
+</root>

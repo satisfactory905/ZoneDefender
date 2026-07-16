@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms</value></resheader>
+
+  <!-- Window titles -->
+  <data name="TitleRulesManager" xml:space="preserve"><value>ZoneDefender — Szabálykezelő</value></data>
+  <data name="TitleSettings" xml:space="preserve"><value>ZoneDefender — Beállítások</value></data>
+  <data name="TitleAddRule" xml:space="preserve"><value>Szabály hozzáadása</value></data>
+  <data name="TitleNewConnection" xml:space="preserve"><value>ZoneDefender — Új kapcsolat</value></data>
+  <data name="TitleFileNotFound" xml:space="preserve"><value>A fájl nem található</value></data>
+
+  <!-- Custom title bar tooltips -->
+  <data name="TitleBarMinimize" xml:space="preserve"><value>Kis méret</value></data>
+  <data name="TitleBarMaximize" xml:space="preserve"><value>Teljes méret</value></data>
+  <data name="TitleBarRestore" xml:space="preserve"><value>Visszaállítás</value></data>
+  <data name="TitleBarClose" xml:space="preserve"><value>Bezárás</value></data>
+
+  <!-- Toolbar buttons -->
+  <data name="ButtonAddRule" xml:space="preserve"><value>Szabály hozzáadása</value></data>
+  <data name="ButtonExport" xml:space="preserve"><value>Exportálás</value></data>
+  <data name="ButtonImport" xml:space="preserve"><value>Importálás</value></data>
+  <data name="ButtonBack" xml:space="preserve"><value>Vissza</value></data>
+  <data name="ToolTipSettings" xml:space="preserve"><value>Beállítások</value></data>
+
+  <!-- DataGrid columns -->
+  <data name="ColumnProcess" xml:space="preserve"><value>Folyamat</value></data>
+  <data name="ColumnFullPath" xml:space="preserve"><value>Teljes elérési út</value></data>
+  <data name="ColumnAction" xml:space="preserve"><value>Művelet</value></data>
+
+  <!-- Common action buttons -->
+  <data name="ButtonAllow" xml:space="preserve"><value>Engedélyezés</value></data>
+  <data name="ButtonBlock" xml:space="preserve"><value>Tiltás</value></data>
+  <data name="ButtonDelete" xml:space="preserve"><value>Törlés</value></data>
+  <data name="ButtonCancel" xml:space="preserve"><value>Mégse</value></data>
+  <data name="ButtonAdd" xml:space="preserve"><value>Hozzáadás</value></data>
+  <data name="PlaceholderSelect" xml:space="preserve"><value>Kiválasztás...</value></data>
+
+  <!-- Context menu -->
+  <data name="MenuCopyPath" xml:space="preserve"><value>Elérési út másolása</value></data>
+  <data name="MenuOpenContainingFolder" xml:space="preserve"><value>Tartalmazó mappa megnyitása</value></data>
+  <data name="MenuWhatIsProcess" xml:space="preserve"><value>Mi ez a folyamat?</value></data>
+
+  <!-- Tray icon -->
+  <data name="TrayTooltip" xml:space="preserve"><value>ZoneDefender</value></data>
+  <data name="MenuOpenRulesManager" xml:space="preserve"><value>Szabálykezelő megnyitása</value></data>
+  <data name="MenuExit" xml:space="preserve"><value>Kilépés</value></data>
+
+  <!-- Connection popup -->
+  <data name="LinkWhatIsThis" xml:space="preserve"><value>Mi ez?</value></data>
+  <data name="CheckboxRemember" xml:space="preserve"><value>Beállítás megjegyzése</value></data>
+  <!-- {0}=address, {1}=port, {2}=protocol -->
+  <data name="PopupConnectionText" xml:space="preserve"><value>Csatlakozási kísérlet: {0}:{1} ({2})</value></data>
+
+  <!-- Add Rule dialog -->
+  <data name="LabelAction" xml:space="preserve"><value>Művelet:</value></data>
+
+  <!-- Settings sections -->
+  <data name="SettingsSectionAppearance" xml:space="preserve"><value>MEGJELENÉS</value></data>
+  <data name="SettingsSectionLogging" xml:space="preserve"><value>NAPLÓZÁS</value></data>
+  <data name="SettingsSectionBlocking" xml:space="preserve"><value>BLOKKOLÁS</value></data>
+  <data name="SettingsSectionVpn" xml:space="preserve"><value>VPN-KOMPATIBILITÁS</value></data>
+
+  <!-- Settings labels and help text -->
+  <data name="SettingsThemeLight" xml:space="preserve"><value>Világos</value></data>
+  <data name="SettingsThemeDark" xml:space="preserve"><value>Sötét</value></data>
+  <data name="SettingsLabelLogLevel" xml:space="preserve"><value>Naplószint</value></data>
+  <data name="SettingsHelpLogLevel" xml:space="preserve"><value>Azonnal érvényes a szolgáltatás és a felhasználói felület naplóira.</value></data>
+  <data name="SettingsLabelBlockMode" xml:space="preserve"><value>Blokkolási mód</value></data>
+  <data name="SettingsHelpBlockMode" xml:space="preserve"><value>Elutasítás azonnal TCP RST-t küld. Eldobás csendesen elveti a csomagokat (időtúllépés: 20 mp).</value></data>
+  <data name="SettingsBlockingIntro" xml:space="preserve"><value>Minden beállítás csak a blokkolt folyamatokra vonatkozik.</value></data>
+  <data name="SettingsLabelBlockIcmp" xml:space="preserve"><value>Kimenő ICMP blokkolása</value></data>
+  <data name="SettingsHelpBlockIcmp" xml:space="preserve"><value>Blokkolja a pinget, a tracert-et és más ICMP-eszközöket. Nem érinti a TCP- vagy UDP-forgalmat.</value></data>
+  <data name="SettingsLabelBlockLoopback" xml:space="preserve"><value>Loopback forgalom blokkolása</value></data>
+  <data name="SettingsHelpBlockLoopback" xml:space="preserve"><value>Rögzíti a loopback forgalmat (127.x.x.x / ::1) és alkalmazza a folyamatszabályokat. Megakadályozza a helyi proxyn keresztüli megkerülést. Hatással lehet a localhoston kommunikáló alkalmazásokra.</value></data>
+  <data name="SettingsDescVpn" xml:space="preserve"><value>Zárja ki a VPN-protokollt, hogy a ZoneDefender ne zavarja az alagútforgalmat.</value></data>
+  <data name="SettingsHelpVpnRestart" xml:space="preserve"><value>A VPN-profil módosítása újraindítja a csomagrögzítést — a kapcsolatok kevesebb mint 1 másodpercig lesznek blokkolva.</value></data>
+
+  <!-- VPN presets — protocol names and port numbers stay in English -->
+  <data name="VpnPresetNone" xml:space="preserve"><value>Nincs</value></data>
+  <data name="VpnPresetIKEv2" xml:space="preserve"><value>IKEv2 / IPSec  —  UDP 500, 4500</value></data>
+  <data name="VpnProvidersIKEv2" xml:space="preserve"><value>ProtonVPN, ExpressVPN, NordVPN, Windows beépített VPN</value></data>
+  <data name="VpnPresetWireGuard" xml:space="preserve"><value>WireGuard  —  UDP 51820</value></data>
+  <data name="VpnProvidersWireGuard" xml:space="preserve"><value>ProtonVPN, Mullvad, Mozilla VPN (Firefox VPN)</value></data>
+  <data name="VpnPresetOpenVPN" xml:space="preserve"><value>OpenVPN  —  UDP 1194</value></data>
+  <data name="VpnProvidersOpenVPN" xml:space="preserve"><value>ExpressVPN, NordVPN, Private Internet Access és mások</value></data>
+  <data name="VpnPresetCustom" xml:space="preserve"><value>Egyéni portok:</value></data>
+  <data name="VpnCustomPortsTooltip" xml:space="preserve"><value>Vesszővel elválasztott UDP-portszámok, pl. 443,8080</value></data>
+
+  <!-- Rule categories -->
+  <data name="CategoryUnanswered" xml:space="preserve"><value>Megválaszolatlan</value></data>
+  <data name="CategorySystem" xml:space="preserve"><value>Rendszer</value></data>
+  <data name="CategoryApplications" xml:space="preserve"><value>Alkalmazások</value></data>
+
+  <!-- Status -->
+  <data name="StatusConnecting" xml:space="preserve"><value>Csatlakozás...</value></data>
+
+  <!-- File-not-found dialogs -->
+  <data name="MsgFileNotFoundBody" xml:space="preserve"><value>A folyamatfájl nem található.</value></data>
+  <!-- {0}=process path -->
+  <data name="MsgFileNotFoundDeleteBody" xml:space="preserve"><value>„{0}" nem található.
+
+Törli ezt a bejegyzést?</value></data>
+
+  <!-- File dialog filters and defaults -->
+  <data name="DialogSelectProcess" xml:space="preserve"><value>Válasszon folyamatot a szabály hozzáadásához</value></data>
+  <data name="FilterExecutables" xml:space="preserve"><value>Végrehajtható fájlok (*.exe)|*.exe</value></data>
+  <data name="FilterJson" xml:space="preserve"><value>JSON-fájlok (*.json)|*.json</value></data>
+  <data name="DefaultExportFilename" xml:space="preserve"><value>zonedefender-rules.json</value></data>
+
+  <!-- VPN detected dialog -->
+  <data name="TitleVpnDetected" xml:space="preserve"><value>ZoneDefender — VPN észlelve</value></data>
+  <!-- {0}=VPN display name, {1}=protocol note e.g. "WireGuard — UDP 51820" -->
+  <data name="VpnDetectedBody" xml:space="preserve"><value>A rendszeren észlelve lett: {0}.
+
+Szeretné, hogy a ZoneDefender engedélyezze a(z) {0} alagútforgalmát ({1}), hogy elkerülje a VPN-nel való ütközést?</value></data>
+  <data name="VpnDetectedSettingsNote" xml:space="preserve"><value>Ezt a beállítást bármikor módosíthatja a Beállítások képernyőn.</value></data>
+  <data name="ButtonNoThanks" xml:space="preserve"><value>Nem, köszönöm</value></data>
+  <data name="ButtonAllowTraffic" xml:space="preserve"><value>Forgalom engedélyezése</value></data>
+
+  <!-- Search query construction (prefix + process name + suffix) -->
+  <data name="SearchQueryPrefix" xml:space="preserve"><value>Mi az a </value></data>
+  <data name="SearchQuerySuffix" xml:space="preserve"><value></value></data>
+</root>

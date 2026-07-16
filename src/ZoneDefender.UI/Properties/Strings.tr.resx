@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms</value></resheader>
+
+  <!-- Window titles -->
+  <data name="TitleRulesManager" xml:space="preserve"><value>ZoneDefender — Kural Yöneticisi</value></data>
+  <data name="TitleSettings" xml:space="preserve"><value>ZoneDefender — Ayarlar</value></data>
+  <data name="TitleAddRule" xml:space="preserve"><value>Kural Ekle</value></data>
+  <data name="TitleNewConnection" xml:space="preserve"><value>ZoneDefender — Yeni Bağlantı</value></data>
+  <data name="TitleFileNotFound" xml:space="preserve"><value>Dosya Bulunamadı</value></data>
+
+  <!-- Custom title bar tooltips -->
+  <data name="TitleBarMinimize" xml:space="preserve"><value>Simge Durumuna Küçült</value></data>
+  <data name="TitleBarMaximize" xml:space="preserve"><value>Ekranı Kapla</value></data>
+  <data name="TitleBarRestore" xml:space="preserve"><value>Geri Yükle</value></data>
+  <data name="TitleBarClose" xml:space="preserve"><value>Kapat</value></data>
+
+  <!-- Toolbar buttons -->
+  <data name="ButtonAddRule" xml:space="preserve"><value>Kural Ekle</value></data>
+  <data name="ButtonExport" xml:space="preserve"><value>Dışa Aktar</value></data>
+  <data name="ButtonImport" xml:space="preserve"><value>İçe Aktar</value></data>
+  <data name="ButtonBack" xml:space="preserve"><value>Geri</value></data>
+  <data name="ToolTipSettings" xml:space="preserve"><value>Ayarlar</value></data>
+
+  <!-- DataGrid columns -->
+  <data name="ColumnProcess" xml:space="preserve"><value>İşlem</value></data>
+  <data name="ColumnFullPath" xml:space="preserve"><value>Tam Yol</value></data>
+  <data name="ColumnAction" xml:space="preserve"><value>Eylem</value></data>
+
+  <!-- Common action buttons -->
+  <data name="ButtonAllow" xml:space="preserve"><value>İzin Ver</value></data>
+  <data name="ButtonBlock" xml:space="preserve"><value>Engelle</value></data>
+  <data name="ButtonDelete" xml:space="preserve"><value>Sil</value></data>
+  <data name="ButtonCancel" xml:space="preserve"><value>İptal</value></data>
+  <data name="ButtonAdd" xml:space="preserve"><value>Ekle</value></data>
+  <data name="PlaceholderSelect" xml:space="preserve"><value>Seç...</value></data>
+
+  <!-- Context menu -->
+  <data name="MenuCopyPath" xml:space="preserve"><value>Yolu Kopyala</value></data>
+  <data name="MenuOpenContainingFolder" xml:space="preserve"><value>İçeren Klasörü Aç</value></data>
+  <data name="MenuWhatIsProcess" xml:space="preserve"><value>Bu işlem nedir?</value></data>
+
+  <!-- Tray icon -->
+  <data name="TrayTooltip" xml:space="preserve"><value>ZoneDefender</value></data>
+  <data name="MenuOpenRulesManager" xml:space="preserve"><value>Kural Yöneticisini Aç</value></data>
+  <data name="MenuExit" xml:space="preserve"><value>Çıkış</value></data>
+
+  <!-- Connection popup -->
+  <data name="LinkWhatIsThis" xml:space="preserve"><value>Bu nedir?</value></data>
+  <data name="CheckboxRemember" xml:space="preserve"><value>Bu ayarı hatırla</value></data>
+  <!-- {0}=address, {1}=port, {2}=protocol -->
+  <data name="PopupConnectionText" xml:space="preserve"><value>{0}:{1} ({2}) adresine bağlanmaya çalışıyor</value></data>
+
+  <!-- Add Rule dialog -->
+  <data name="LabelAction" xml:space="preserve"><value>Eylem:</value></data>
+
+  <!-- Settings sections -->
+  <data name="SettingsSectionAppearance" xml:space="preserve"><value>GÖRÜNÜM</value></data>
+  <data name="SettingsSectionLogging" xml:space="preserve"><value>GÜNLÜKLEME</value></data>
+  <data name="SettingsSectionBlocking" xml:space="preserve"><value>ENGELLEME</value></data>
+  <data name="SettingsSectionVpn" xml:space="preserve"><value>VPN UYUMLULUĞU</value></data>
+
+  <!-- Settings labels and help text -->
+  <data name="SettingsThemeLight" xml:space="preserve"><value>Açık</value></data>
+  <data name="SettingsThemeDark" xml:space="preserve"><value>Koyu</value></data>
+  <data name="SettingsLabelLogLevel" xml:space="preserve"><value>Günlük düzeyi</value></data>
+  <data name="SettingsHelpLogLevel" xml:space="preserve"><value>Servis ve arayüz günlüklerine hemen uygulanır.</value></data>
+  <data name="SettingsLabelBlockMode" xml:space="preserve"><value>Engelleme modu</value></data>
+  <data name="SettingsHelpBlockMode" xml:space="preserve"><value>Reddet, TCP RST'yi hemen gönderir. Bırak, paketleri sessizce atar (20 sn zaman aşımı).</value></data>
+  <data name="SettingsBlockingIntro" xml:space="preserve"><value>Her ayar yalnızca engellenen işlemler için geçerlidir.</value></data>
+  <data name="SettingsLabelBlockIcmp" xml:space="preserve"><value>Giden ICMP'yi engelle</value></data>
+  <data name="SettingsHelpBlockIcmp" xml:space="preserve"><value>Ping, tracert ve diğer ICMP araçlarını engeller. TCP veya UDP trafiğini etkilemez.</value></data>
+  <data name="SettingsLabelBlockLoopback" xml:space="preserve"><value>Geri döngü trafiğini engelle</value></data>
+  <data name="SettingsHelpBlockLoopback" xml:space="preserve"><value>Geri döngü trafiğini (127.x.x.x / ::1) yakalar ve işlem kurallarını uygular. Yerel proxy'ler aracılığıyla atlatmayı önler. localhost üzerinden iletişim kuran uygulamaları etkileyebilir.</value></data>
+  <data name="SettingsDescVpn" xml:space="preserve"><value>ZoneDefender'ın tünel trafiğine müdahale etmemesi için bir VPN protokolünü dışarıda bırakın.</value></data>
+  <data name="SettingsHelpVpnRestart" xml:space="preserve"><value>VPN profilini değiştirmek paket yakalamayı yeniden başlatır — bağlantılar 1 saniyeden kısa süre engellenir.</value></data>
+
+  <!-- VPN presets — protocol names and port numbers stay in English -->
+  <data name="VpnPresetNone" xml:space="preserve"><value>Yok</value></data>
+  <data name="VpnPresetIKEv2" xml:space="preserve"><value>IKEv2 / IPSec  —  UDP 500, 4500</value></data>
+  <data name="VpnProvidersIKEv2" xml:space="preserve"><value>ProtonVPN, ExpressVPN, NordVPN, Windows yerleşik VPN</value></data>
+  <data name="VpnPresetWireGuard" xml:space="preserve"><value>WireGuard  —  UDP 51820</value></data>
+  <data name="VpnProvidersWireGuard" xml:space="preserve"><value>ProtonVPN, Mullvad, Mozilla VPN (Firefox VPN)</value></data>
+  <data name="VpnPresetOpenVPN" xml:space="preserve"><value>OpenVPN  —  UDP 1194</value></data>
+  <data name="VpnProvidersOpenVPN" xml:space="preserve"><value>ExpressVPN, NordVPN, Private Internet Access ve diğerleri</value></data>
+  <data name="VpnPresetCustom" xml:space="preserve"><value>Özel portlar:</value></data>
+  <data name="VpnCustomPortsTooltip" xml:space="preserve"><value>Virgülle ayrılmış UDP port numaraları, örn. 443,8080</value></data>
+
+  <!-- Rule categories -->
+  <data name="CategoryUnanswered" xml:space="preserve"><value>Yanıtsız</value></data>
+  <data name="CategorySystem" xml:space="preserve"><value>Sistem</value></data>
+  <data name="CategoryApplications" xml:space="preserve"><value>Uygulamalar</value></data>
+
+  <!-- Status -->
+  <data name="StatusConnecting" xml:space="preserve"><value>Bağlanıyor...</value></data>
+
+  <!-- File-not-found dialogs -->
+  <data name="MsgFileNotFoundBody" xml:space="preserve"><value>İşlem dosyası bulunamadı.</value></data>
+  <!-- {0}=process path -->
+  <data name="MsgFileNotFoundDeleteBody" xml:space="preserve"><value>"{0}" bulunamadı.
+
+Bu girişi silmek istiyor musunuz?</value></data>
+
+  <!-- File dialog filters and defaults -->
+  <data name="DialogSelectProcess" xml:space="preserve"><value>Kural eklemek için işlem seçin</value></data>
+  <data name="FilterExecutables" xml:space="preserve"><value>Çalıştırılabilir dosyalar (*.exe)|*.exe</value></data>
+  <data name="FilterJson" xml:space="preserve"><value>JSON dosyaları (*.json)|*.json</value></data>
+  <data name="DefaultExportFilename" xml:space="preserve"><value>zonedefender-rules.json</value></data>
+
+  <!-- VPN detected dialog -->
+  <data name="TitleVpnDetected" xml:space="preserve"><value>ZoneDefender — VPN Algılandı</value></data>
+  <!-- {0}=VPN display name, {1}=protocol note e.g. "WireGuard — UDP 51820" -->
+  <data name="VpnDetectedBody" xml:space="preserve"><value>Bu sistemde {0} algılandı.
+
+ZoneDefender'ın VPN'inizle çakışmayı önlemek amacıyla {0} tünel trafiğine ({1}) izin vermesini ister misiniz?</value></data>
+  <data name="VpnDetectedSettingsNote" xml:space="preserve"><value>Bu ayarı istediğiniz zaman Ayarlar ekranından değiştirebilirsiniz.</value></data>
+  <data name="ButtonNoThanks" xml:space="preserve"><value>Hayır, Teşekkürler</value></data>
+  <data name="ButtonAllowTraffic" xml:space="preserve"><value>Trafiğe İzin Ver</value></data>
+
+  <!-- Search query construction (prefix + process name + suffix) -->
+  <data name="SearchQueryPrefix" xml:space="preserve"><value></value></data>
+  <data name="SearchQuerySuffix" xml:space="preserve"><value> nedir</value></data>
+</root>

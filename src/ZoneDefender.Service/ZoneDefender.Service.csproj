@@ -1,0 +1,29 @@
+<Project Sdk="Microsoft.NET.Sdk.Worker">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Extensions.Hosting.WindowsServices" Version="10.0.3" />
+    <ProjectReference Include="..\ZoneDefender.Core\ZoneDefender.Core.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <AssemblyAttribute Include="System.Runtime.CompilerServices.InternalsVisibleToAttribute">
+      <_Parameter1>ZoneDefender.Service.Tests</_Parameter1>
+    </AssemblyAttribute>
+  </ItemGroup>
+  <ItemGroup>
+    <None Update="windivert\WinDivert.dll">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+      <Link>WinDivert.dll</Link>
+    </None>
+    <None Update="windivert\WinDivert64.sys">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+      <Link>WinDivert64.sys</Link>
+    </None>
+  </ItemGroup>
+</Project>
